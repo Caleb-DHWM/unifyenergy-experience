@@ -1,0 +1,1886 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#050811" />
+<title>Unify Energy — One Container. One Megawatt. Anywhere.</title>
+<meta name="description" content="A 20-foot container that delivers one megawatt of clean firm power, behind the meter, anywhere on earth. The cinematic dossier." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,800&family=Archivo+Black&family=Big+Shoulders+Display:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap" />
+<style>
+/* =========================================================
+   UNIFY ENERGY — CINEMATIC DOSSIER
+   Single-file institutional editorial experience.
+   ========================================================= */
+:root{
+  --onyx:#050811;
+  --onyx-2:#0B1020;
+  --onyx-3:#10182E;
+  --navy:#1A2747;
+  --cyan:#00B6FF;
+  --cyan-soft:#7FD7FF;
+  --gold:#F5B82E;
+  --gold-soft:#FBE2A0;
+  --paper:#F7F7F4;
+  --paper-2:#ECEAE2;
+  --ink:#0D1424;
+  --ink-2:#3A4256;
+  --rust:#8C3A12;
+  --copper:#C67932;
+  --olive:#5C6B3A;
+  --crimson:#7C0A1B;
+  --red:#D7263D;
+  --indigo:#1F4DC1;
+  --line:rgba(247,247,244,.10);
+  --line-dark:rgba(13,20,36,.12);
+  --serif:'Playfair Display',ui-serif,Georgia,serif;
+  --display:'Archivo Black','Arial Black',Impact,sans-serif;
+  --condensed:'Big Shoulders Display','Arial Narrow',Impact,sans-serif;
+  --sans:'Inter','Helvetica Neue',Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  font-weight:400;
+  line-height:1.55;
+  color:var(--paper);
+  background:var(--onyx);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+  font-feature-settings:"ss01","cv11","kern";
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--cyan);color:var(--onyx)}
+
+/* ---------- Typographic primitives ---------- */
+.eyebrow{
+  font-family:var(--mono);
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--cyan);
+  display:inline-flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:currentColor;display:inline-block}
+.eyebrow.gold{color:var(--gold)}
+.eyebrow.ink{color:var(--ink-2)}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.serif{font-family:var(--serif)}
+.condensed{font-family:var(--condensed);text-transform:uppercase;letter-spacing:-.01em;line-height:.88}
+.display{font-family:var(--display);text-transform:uppercase;letter-spacing:-.01em;line-height:.95}
+.italic{font-style:italic}
+
+h1,h2,h3,h4{margin:0;font-weight:400;letter-spacing:-.02em}
+.h-marquee{font-family:var(--serif);font-size:clamp(64px,11.5vw,196px);line-height:.92;font-weight:500;letter-spacing:-.035em}
+.h-marquee em{font-style:italic;font-weight:500;color:var(--cyan)}
+.h-display{font-family:var(--serif);font-size:clamp(40px,6.4vw,104px);line-height:.96;font-weight:500;letter-spacing:-.028em}
+.h-display em{font-style:italic;color:var(--cyan)}
+.h-section{font-family:var(--serif);font-size:clamp(34px,4.6vw,76px);line-height:1.02;font-weight:500;letter-spacing:-.022em}
+.h-section em{font-style:italic;color:var(--cyan)}
+.h-card{font-family:var(--serif);font-size:clamp(24px,2.6vw,40px);line-height:1.08;font-weight:600;letter-spacing:-.015em}
+.lede{font-family:var(--serif);font-size:clamp(20px,2.1vw,30px);line-height:1.35;font-weight:400;letter-spacing:-.005em;color:var(--paper)}
+.lede.ink{color:var(--ink)}
+.body{font-size:clamp(15px,1.05vw,17px);line-height:1.7;color:rgba(247,247,244,.78);max-width:62ch}
+.body.ink{color:rgba(13,20,36,.78)}
+.kicker{font-family:var(--condensed);font-weight:700;font-size:clamp(14px,1vw,16px);letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+
+/* ---------- Layout primitives ---------- */
+.shell{width:100%;max-width:1440px;margin:0 auto;padding:0 max(24px,3.5vw)}
+.shell-wide{width:100%;max-width:1680px;margin:0 auto;padding:0 max(24px,2.5vw)}
+section{position:relative}
+.bleed{position:relative;width:100%}
+.paper{background:var(--paper);color:var(--ink)}
+.onyx{background:var(--onyx);color:var(--paper)}
+.onyx-2{background:var(--onyx-2);color:var(--paper)}
+
+/* ---------- Reveal system ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1.1s var(--ease-out),transform 1.1s var(--ease-out)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}
+.reveal.d2{transition-delay:.18s}
+.reveal.d3{transition-delay:.28s}
+.reveal.d4{transition-delay:.38s}
+.reveal.d5{transition-delay:.48s}
+.mask{display:inline-block;overflow:hidden;vertical-align:bottom}
+.mask>span{display:inline-block;transform:translateY(110%);transition:transform 1.2s var(--ease-out)}
+.in .mask>span,.mask.in>span{transform:none}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .mask>span{transform:none;transition:none}
+  .marquee-track{animation:none!important}
+  .float,.pulse,.spin-slow{animation:none!important}
+}
+
+/* ---------- Top nav ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px max(20px,3vw);
+  font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--paper);
+  mix-blend-mode:difference;
+  pointer-events:none;
+}
+.nav>*{pointer-events:auto}
+.nav .brand{display:flex;align-items:center;gap:10px;font-weight:500}
+.nav .brand svg{width:22px;height:22px}
+.nav .links{display:flex;gap:28px;opacity:.85}
+.nav .links a{position:relative}
+.nav .links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease-out)}
+.nav .links a:hover::after{transform:scaleX(1)}
+.nav .right{display:flex;align-items:center;gap:18px}
+.nav .pill{
+  border:1px solid currentColor;border-radius:999px;
+  padding:8px 14px;font-size:10px;
+  transition:background .3s var(--ease),color .3s var(--ease);
+}
+.nav .pill:hover{background:var(--paper);color:var(--onyx)}
+@media (max-width:880px){.nav .links{display:none}}
+
+/* ---------- Scroll progress + chapter ---------- */
+.progress{position:fixed;left:0;right:0;top:0;height:2px;z-index:90;background:transparent;pointer-events:none}
+.progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--gold));transition:width .12s linear}
+.chapter-tag{
+  position:fixed;left:max(20px,3vw);bottom:24px;z-index:70;
+  font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--paper);
+  display:flex;align-items:center;gap:10px;
+  mix-blend-mode:difference;pointer-events:none;
+  opacity:.85;
+}
+.chapter-tag .dot{width:6px;height:6px;border-radius:50%;background:var(--cyan)}
+.chapter-tag .label{transition:opacity .4s var(--ease)}
+
+/* ---------- Sound + reduce-motion toggle ---------- */
+.controls{
+  position:fixed;right:max(20px,3vw);bottom:24px;z-index:70;
+  display:flex;flex-direction:column;gap:10px;
+  font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  mix-blend-mode:difference;color:var(--paper);
+}
+.controls button{
+  border:1px solid currentColor;border-radius:999px;padding:8px 12px;
+  display:inline-flex;align-items:center;gap:8px;background:transparent;
+  pointer-events:auto;
+}
+
+/* ---------- HERO ACT I ---------- */
+.hero{
+  position:relative;min-height:100vh;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:max(120px,12vh) max(24px,3.5vw) max(40px,5vh);
+  overflow:hidden;
+  background:radial-gradient(1200px 800px at 20% 15%, rgba(0,182,255,.08), transparent 60%),
+             radial-gradient(900px 700px at 90% 90%, rgba(245,184,46,.05), transparent 60%),
+             var(--onyx);
+}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 55%,rgba(5,8,17,.55) 80%,rgba(5,8,17,.95) 100%);pointer-events:none}
+.hero .grid-bg{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(127,215,255,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(127,215,255,.04) 1px,transparent 1px);
+  background-size:80px 80px;
+  mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:5;max-width:1440px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:36px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:28px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.6)}
+.hero-meta span b{font-weight:500;color:var(--paper)}
+.hero-title{font-family:var(--serif);font-weight:500;font-size:clamp(54px,11.2vw,188px);line-height:.9;letter-spacing:-.035em;margin:0}
+.hero-title .em{font-style:italic;color:var(--cyan)}
+.hero-title .row{display:block;overflow:hidden}
+.hero-title .row>span{display:inline-block;transform:translateY(110%);animation:rise 1.4s var(--ease-out) forwards}
+.hero-title .row:nth-child(2)>span{animation-delay:.12s}
+.hero-title .row:nth-child(3)>span{animation-delay:.24s}
+.hero-title .row:nth-child(4)>span{animation-delay:.36s}
+@keyframes rise{to{transform:none}}
+.hero-foot{display:grid;grid-template-columns:1.4fr .6fr .8fr;gap:36px;align-items:end;border-top:1px solid var(--line);padding-top:24px}
+.hero-foot .deck{font-family:var(--serif);font-size:clamp(18px,1.6vw,26px);line-height:1.4;color:rgba(247,247,244,.92);max-width:46ch}
+.hero-foot .deck em{font-style:italic;color:var(--cyan)}
+.hero-foot .stat{display:flex;flex-direction:column;gap:6px}
+.hero-foot .stat b{font-family:var(--display);font-size:clamp(28px,3.4vw,48px);letter-spacing:-.02em;color:var(--paper)}
+.hero-foot .stat span{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.55)}
+.scroll-cue{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);font-family:var(--mono);font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:rgba(247,247,244,.55);display:flex;align-items:center;gap:10px;z-index:5}
+.scroll-cue .bar{width:1px;height:28px;background:linear-gradient(180deg,transparent,var(--cyan),transparent);animation:cue 2.4s var(--ease) infinite}
+@keyframes cue{0%,100%{opacity:.3}50%{opacity:1}}
+@media (max-width:880px){.hero-foot{grid-template-columns:1fr;gap:18px}.scroll-cue{display:none}}
+
+/* ---------- Ticker / marquee ---------- */
+.ticker{
+  background:var(--onyx-2);color:var(--paper);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  overflow:hidden;padding:14px 0;
+  font-family:var(--condensed);font-weight:700;font-size:clamp(16px,1.6vw,22px);letter-spacing:.04em;text-transform:uppercase;
+  white-space:nowrap;
+}
+.ticker .track{display:inline-flex;gap:48px;animation:slide 60s linear infinite}
+.ticker .track span{display:inline-flex;align-items:center;gap:48px;color:rgba(247,247,244,.85)}
+.ticker .track span i{color:var(--cyan);font-style:normal}
+.ticker .track .dot{color:var(--gold);opacity:.6}
+@keyframes slide{from{transform:none}to{transform:translateX(-50%)}}
+
+
+/* ---------- ACT II — The Demand ---------- */
+.act-pad{padding:clamp(96px,12vh,180px) 0}
+.act-pad-tight{padding:clamp(72px,9vh,140px) 0}
+.act-num{font-family:var(--mono);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:rgba(247,247,244,.5);display:flex;align-items:center;gap:14px}
+.act-num.ink{color:rgba(13,20,36,.5)}
+.act-num .line{flex:0 0 48px;height:1px;background:currentColor;opacity:.45}
+
+.demand-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start;margin-top:56px}
+@media (max-width:1080px){.demand-grid{grid-template-columns:1fr;gap:48px}}
+.demand-stats{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:36px}
+.demand-stats .cell{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px;min-height:160px}
+.demand-stats .cell b{font-family:var(--display);font-size:clamp(34px,3.8vw,56px);letter-spacing:-.02em;color:var(--paper);line-height:1}
+.demand-stats .cell .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.55)}
+.demand-stats .cell .src{font-family:var(--mono);font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:rgba(127,215,255,.6);margin-top:auto}
+
+.chart-card{background:var(--onyx-2);border:1px solid var(--line);padding:28px;border-radius:2px;position:relative;overflow:hidden}
+.chart-card h4{font-family:var(--serif);font-size:24px;font-weight:500;letter-spacing:-.01em;margin-bottom:8px}
+.chart-card .sub{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.5);margin-bottom:20px}
+.chart-svg{width:100%;height:280px;display:block}
+
+/* ---------- Quote breakers ---------- */
+.breaker{
+  background:var(--onyx);color:var(--paper);
+  padding:clamp(80px,12vh,160px) max(24px,3.5vw);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.breaker.paper{background:var(--paper);color:var(--ink);border-color:rgba(13,20,36,.08)}
+.breaker .quote{
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(34px,5.4vw,84px);line-height:1.06;font-weight:500;letter-spacing:-.02em;
+  max-width:1100px;margin:0 auto;text-align:center;
+}
+.breaker .quote em{font-style:normal;color:var(--cyan)}
+.breaker .attrib{margin-top:32px;text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.55)}
+.breaker.paper .attrib{color:rgba(13,20,36,.5)}
+.breaker .glow{position:absolute;inset:0;background:radial-gradient(60% 80% at 50% 50%, rgba(0,182,255,.10), transparent 70%);pointer-events:none}
+
+/* ---------- ACT III — Container reveal ---------- */
+.container-stage{
+  background:var(--onyx);color:var(--paper);
+  padding:clamp(96px,14vh,200px) 0;
+  position:relative;overflow:hidden;
+  border-top:1px solid var(--line);
+}
+.container-stage::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(900px 600px at 50% 30%, rgba(0,182,255,.08), transparent 60%);
+}
+.container-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:64px}
+@media (max-width:1080px){.container-head{grid-template-columns:1fr;gap:24px}}
+
+.container-svg-wrap{position:relative;width:100%;aspect-ratio:16/9;max-width:1320px;margin:0 auto}
+.container-svg-wrap svg{width:100%;height:100%}
+.container-anno{
+  position:absolute;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(247,247,244,.85);display:flex;flex-direction:column;gap:4px;
+}
+.container-anno .lbl{color:var(--cyan)}
+.container-anno .val{font-family:var(--serif);font-size:14px;font-style:italic;color:var(--paper);text-transform:none;letter-spacing:0}
+.container-anno::before{content:"";position:absolute;width:6px;height:6px;background:var(--cyan);border-radius:50%}
+
+.container-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:80px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+@media (max-width:880px){.container-stats{grid-template-columns:1fr 1fr}}
+.container-stats .cell{padding:32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.container-stats b{font-family:var(--display);font-size:clamp(28px,3.4vw,46px);letter-spacing:-.02em;line-height:1}
+.container-stats b .cy{color:var(--cyan)}
+.container-stats .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.55)}
+
+/* ---------- ACT IV — Six tech showcase ---------- */
+.tech-deck{background:var(--paper);color:var(--ink);padding:clamp(96px,12vh,180px) 0}
+.tech-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:64px}
+@media (max-width:1080px){.tech-intro{grid-template-columns:1fr;gap:28px}}
+.tech-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:auto;gap:0;border-top:1px solid rgba(13,20,36,.12);border-left:1px solid rgba(13,20,36,.12)}
+@media (max-width:1280px){.tech-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.tech-grid{grid-template-columns:1fr}}
+
+.tech-card{
+  position:relative;border-right:1px solid rgba(13,20,36,.12);border-bottom:1px solid rgba(13,20,36,.12);
+  padding:32px 28px 36px;display:flex;flex-direction:column;gap:18px;min-height:520px;
+  background:var(--paper);transition:background .5s var(--ease),color .5s var(--ease);
+  overflow:hidden;
+}
+.tech-card .index{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(13,20,36,.45);display:flex;justify-content:space-between}
+.tech-card .name{font-family:var(--serif);font-size:clamp(22px,1.8vw,28px);font-weight:600;line-height:1.1;letter-spacing:-.01em;margin-top:6px}
+.tech-card .role{font-family:var(--condensed);font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:rgba(13,20,36,.65);font-weight:600}
+.tech-card .visual{flex:1;display:flex;align-items:center;justify-content:center;margin:8px 0 12px;min-height:160px;position:relative}
+.tech-card .visual svg{width:100%;height:170px}
+.tech-card .body{font-size:13px;line-height:1.6;color:rgba(13,20,36,.7)}
+.tech-card .trl{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(13,20,36,.6);margin-top:auto;padding-top:14px;border-top:1px solid rgba(13,20,36,.08)}
+.tech-card .trl b{color:var(--ink)}
+.tech-card:hover{background:var(--onyx);color:var(--paper)}
+.tech-card:hover .index,.tech-card:hover .role,.tech-card:hover .body,.tech-card:hover .trl{color:rgba(247,247,244,.75)}
+.tech-card:hover .trl b{color:var(--paper)}
+.tech-card:hover .trl{border-top-color:rgba(247,247,244,.18)}
+.tech-card:hover .visual svg [data-stroke]{stroke:var(--cyan)}
+.tech-card:hover .visual svg [data-fill]{fill:var(--cyan)}
+
+/* ---------- ACT V — Economics ---------- */
+.econ{background:var(--onyx);color:var(--paper);padding:clamp(96px,12vh,180px) 0;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.econ::before{content:"";position:absolute;inset:0;background:radial-gradient(800px 600px at 80% 20%, rgba(245,184,46,.06), transparent 70%);pointer-events:none}
+.econ-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start;margin-top:56px}
+@media (max-width:1080px){.econ-grid{grid-template-columns:1fr;gap:40px}}
+.cop-chart{width:100%;height:340px;display:block}
+.cop-legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.6)}
+.cop-legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:middle}
+
+.price-rail{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+@media (max-width:880px){.price-rail{grid-template-columns:1fr}}
+.price-rail .cell{padding:30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.price-rail .tag{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+.price-rail .big{font-family:var(--display);font-size:clamp(28px,3vw,42px);letter-spacing:-.02em;line-height:1}
+.price-rail .desc{font-size:13px;color:rgba(247,247,244,.7);line-height:1.6}
+
+/* ---------- ACT VI — Markets ---------- */
+.markets{background:var(--paper);color:var(--ink);padding:clamp(96px,12vh,180px) 0}
+.markets-rail{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(13,20,36,.12);border-left:1px solid rgba(13,20,36,.12)}
+@media (max-width:1080px){.markets-rail{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.markets-rail{grid-template-columns:1fr}}
+.market-card{
+  position:relative;border-right:1px solid rgba(13,20,36,.12);border-bottom:1px solid rgba(13,20,36,.12);
+  padding:36px 28px;display:flex;flex-direction:column;gap:20px;min-height:540px;overflow:hidden;
+  background:var(--paper);transition:transform .5s var(--ease);
+}
+.market-card .num{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(13,20,36,.4)}
+.market-card .title{font-family:var(--serif);font-size:clamp(30px,2.6vw,42px);font-weight:600;line-height:.95;letter-spacing:-.02em;margin-top:6px;color:var(--ink)}
+.market-card .title em{font-style:italic}
+.market-card .scene{width:100%;height:200px;border-radius:2px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.market-card .body{font-size:13.5px;line-height:1.6;color:rgba(13,20,36,.7)}
+.market-card .metric{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(13,20,36,.6);margin-top:auto;padding-top:14px;border-top:1px solid rgba(13,20,36,.08);display:flex;justify-content:space-between}
+.market-card .metric b{color:var(--ink)}
+.market-card[data-vertical="data"] .scene{background:linear-gradient(135deg,#0B1A3E,#1F4DC1)}
+.market-card[data-vertical="mil"] .scene{background:linear-gradient(135deg,#3C3A2A,#5C6B3A)}
+.market-card[data-vertical="mining"] .scene{background:linear-gradient(135deg,#8C3A12,#C67932)}
+.market-card[data-vertical="disaster"] .scene{background:linear-gradient(135deg,#7C0A1B,#D7263D)}
+.market-card .scene svg{width:80%;height:80%;opacity:.85}
+
+/* ---------- ACT VII — Capital ladder ---------- */
+.capital{background:var(--onyx);color:var(--paper);padding:clamp(96px,12vh,180px) 0;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.capital::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 700px at 20% 80%, rgba(0,182,255,.06), transparent 70%);pointer-events:none}
+.ladder{position:relative;margin-top:80px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;align-items:end;min-height:480px;border-bottom:1px solid var(--line)}
+.ladder .rung{
+  position:relative;border-left:1px solid var(--line);padding:24px 24px 28px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;
+  height:var(--h);transition:height 1.2s var(--ease-out);
+}
+.ladder.in .rung[data-r="1"]{--h:32%}
+.ladder.in .rung[data-r="2"]{--h:54%}
+.ladder.in .rung[data-r="3"]{--h:78%}
+.ladder.in .rung[data-r="4"]{--h:100%}
+.ladder .rung:not(:in){--h:0%}
+.ladder .rung{--h:0%}
+.ladder .rung::before{
+  content:"";position:absolute;left:-1px;right:0;bottom:0;height:100%;
+  background:linear-gradient(180deg,rgba(0,182,255,.18),rgba(0,182,255,.03) 70%,transparent);
+  border-left:2px solid var(--cyan);
+  z-index:-1;
+}
+.ladder .rung[data-r="1"]::before{border-left-color:rgba(0,182,255,.5)}
+.ladder .rung[data-r="2"]::before{border-left-color:rgba(0,182,255,.7)}
+.ladder .rung[data-r="3"]::before{border-left-color:rgba(0,182,255,.9)}
+.ladder .rung[data-r="4"]::before{border-left-color:var(--gold);background:linear-gradient(180deg,rgba(245,184,46,.22),rgba(245,184,46,.03) 70%,transparent)}
+.ladder .rung .tier{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+.ladder .rung[data-r="4"] .tier{color:var(--gold)}
+.ladder .rung .amt{font-family:var(--display);font-size:clamp(28px,3.6vw,52px);letter-spacing:-.02em;line-height:1}
+.ladder .rung .label{font-family:var(--serif);font-style:italic;font-size:clamp(15px,1.2vw,20px);color:rgba(247,247,244,.85);line-height:1.3}
+.ladder .rung .use{font-size:12px;line-height:1.55;color:rgba(247,247,244,.6)}
+@media (max-width:880px){.ladder{grid-template-columns:1fr;min-height:auto}.ladder .rung{height:auto;padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}.ladder .rung::before{display:none}}
+
+/* ---------- ACT VIII — Team ---------- */
+.team{background:var(--paper);color:var(--ink);padding:clamp(96px,12vh,180px) 0}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(13,20,36,.12);border-left:1px solid rgba(13,20,36,.12)}
+@media (max-width:880px){.team-grid{grid-template-columns:1fr}}
+.team-card{padding:36px 28px;border-right:1px solid rgba(13,20,36,.12);border-bottom:1px solid rgba(13,20,36,.12);display:flex;flex-direction:column;gap:14px;min-height:480px}
+.team-card .avatar{width:96px;height:96px;border-radius:50%;background:var(--onyx);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:28px;letter-spacing:.02em;margin-bottom:6px;position:relative;overflow:hidden}
+.team-card .avatar::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,rgba(0,182,255,.4),transparent 60%)}
+.team-card .role{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(13,20,36,.5)}
+.team-card .name{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:-.01em;line-height:1.05}
+.team-card .bio{font-size:13.5px;line-height:1.6;color:rgba(13,20,36,.7)}
+.team-card .meta{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(13,20,36,.45);margin-top:auto;padding-top:14px;border-top:1px solid rgba(13,20,36,.08)}
+
+.validators{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media (max-width:880px){.validators{grid-template-columns:1fr 1fr}}
+.validators .v{padding:20px;border:1px solid rgba(13,20,36,.12);background:#fff;display:flex;flex-direction:column;gap:6px}
+.validators .v .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(13,20,36,.5)}
+.validators .v .nm{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.validators .v .det{font-size:12px;color:rgba(13,20,36,.65);line-height:1.5}
+
+/* ---------- ACT IX — CTA ---------- */
+.cta{background:var(--onyx);color:var(--paper);padding:clamp(120px,16vh,220px) 0 80px;text-align:center;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 700px at 50% 30%, rgba(0,182,255,.10), transparent 60%),radial-gradient(800px 600px at 50% 90%, rgba(245,184,46,.06), transparent 70%)}
+.cta-marquee{font-family:var(--serif);font-style:italic;font-size:clamp(60px,11vw,180px);line-height:.95;font-weight:500;letter-spacing:-.035em;margin:0 auto;max-width:1200px;position:relative;z-index:2}
+.cta-marquee em{font-style:normal;color:var(--cyan)}
+.cta-lede{font-family:var(--serif);font-size:clamp(18px,1.8vw,26px);line-height:1.4;color:rgba(247,247,244,.85);margin:40px auto 0;max-width:680px;position:relative;z-index:2}
+.cta-btn{
+  display:inline-flex;align-items:center;gap:18px;
+  margin-top:56px;
+  padding:22px 42px;border-radius:999px;
+  background:var(--paper);color:var(--onyx);
+  font-family:var(--display);font-size:clamp(14px,1.1vw,17px);letter-spacing:.04em;text-transform:uppercase;
+  transition:transform .5s var(--ease-out),box-shadow .5s var(--ease-out);
+  position:relative;z-index:2;
+  box-shadow:0 30px 80px rgba(0,182,255,.08),0 6px 24px rgba(0,0,0,.4);
+}
+.cta-btn:hover{transform:translateY(-3px);box-shadow:0 50px 120px rgba(0,182,255,.18),0 12px 40px rgba(0,0,0,.5)}
+.cta-btn .arrow{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--onyx);color:var(--paper);display:flex;align-items:center;justify-content:center;transition:transform .4s var(--ease)}
+.cta-btn:hover .arrow{transform:translateX(4px)}
+.cta-foot{margin-top:80px;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.55);position:relative;z-index:2}
+.cta-foot a:hover{color:var(--cyan)}
+
+/* ---------- Footer ---------- */
+.footer{background:#04060D;color:rgba(247,247,244,.55);padding:48px 0 32px;border-top:1px solid var(--line);font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+.footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.footer .row b{color:var(--paper);font-weight:500}
+.footer .disclaimer{margin-top:24px;line-height:1.6;font-family:var(--sans);font-size:11px;letter-spacing:.01em;text-transform:none;color:rgba(247,247,244,.4);max-width:90ch}
+
+/* ---------- Cursor blob ---------- */
+.cursor{
+  position:fixed;width:24px;height:24px;border-radius:50%;
+  background:transparent;border:1px solid var(--cyan);
+  pointer-events:none;z-index:100;
+  transform:translate(-50%,-50%) scale(1);
+  transition:transform .25s var(--ease),background .3s var(--ease);
+  mix-blend-mode:difference;
+}
+.cursor.hover{transform:translate(-50%,-50%) scale(2);background:rgba(0,182,255,.2)}
+@media (hover:none){.cursor{display:none}}
+
+/* ---------- Number theater ---------- */
+.num-theater{display:flex;flex-wrap:wrap;gap:0;margin-top:48px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.num-theater .t{flex:1 1 200px;padding:32px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px;min-height:160px}
+.num-theater .t .val{font-family:var(--display);font-size:clamp(30px,3.4vw,50px);letter-spacing:-.02em;line-height:1;color:var(--paper)}
+.num-theater .t .val .u{font-family:var(--mono);font-size:.5em;color:var(--cyan);margin-left:6px;letter-spacing:.1em}
+.num-theater .t .lbl{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.5)}
+.num-theater .t .src{margin-top:auto;font-family:var(--mono);font-size:9px;letter-spacing:.18em;color:rgba(127,215,255,.6);text-transform:uppercase}
+
+/* ---------- Horizontal scroll moment ---------- */
+.h-scroll{
+  position:relative;overflow:hidden;background:var(--onyx);color:var(--paper);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.h-scroll .track{
+  display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.h-scroll .track::-webkit-scrollbar{display:none}
+.h-scroll .panel{
+  flex:0 0 100%;scroll-snap-align:start;
+  padding:clamp(80px,11vh,140px) max(24px,3.5vw);
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+  min-height:78vh;
+}
+@media (max-width:1080px){.h-scroll .panel{grid-template-columns:1fr;gap:32px}}
+.h-scroll .panel .kicker{margin-bottom:12px}
+
+/* ---------- Print ---------- */
+@media print{
+  body{background:#fff;color:#000}
+  .nav,.controls,.chapter-tag,.progress,.cursor,canvas,.scroll-cue,.ticker{display:none!important}
+  .hero,.container-stage,.econ,.capital,.cta,.breaker{background:#fff;color:#000;padding:24px 0!important}
+  .h-marquee,.h-display,.h-section,.h-card,.hero-title,.cta-marquee{color:#000!important}
+  .h-marquee em,.h-display em,.h-section em,.hero-title .em,.cta-marquee em,.lede em{color:#1A2747!important}
+  *{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}
+  .reveal,.mask>span{opacity:1!important;transform:none!important}
+  section,.shell,.shell-wide{break-inside:avoid;page-break-inside:avoid}
+}
+
+/* ---------- Misc utility ---------- */
+.center{text-align:center}
+.right{text-align:right}
+.cap{text-transform:uppercase;letter-spacing:.18em}
+.cyan{color:var(--cyan)}
+.gold{color:var(--gold)}
+.muted{opacity:.6}
+.divider{height:1px;background:var(--line);width:100%;margin:48px 0}
+.divider.ink{background:var(--line-dark)}
+.pull{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}
+@media (max-width:1080px){.pull{grid-template-columns:1fr;gap:24px}}
+.float{animation:float 6s var(--ease) infinite}
+@keyframes float{0%,100%{transform:none}50%{transform:translateY(-8px)}}
+.pulse{animation:pulse 3s var(--ease) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.6}}
+.spin-slow{animation:spin 30s linear infinite;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.context-strip{display:flex;flex-wrap:wrap;gap:24px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.55);border-top:1px solid var(--line);padding-top:18px;margin-top:32px}
+.context-strip.ink{color:rgba(13,20,36,.55);border-top-color:rgba(13,20,36,.1)}
+.context-strip span b{color:var(--paper);font-weight:500}
+.context-strip.ink span b{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<!-- ===================== UI CHROME ===================== -->
+<div class="cursor" id="cursor"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<nav class="nav" aria-label="Primary">
+  <a class="brand" href="#top" data-cursor>
+    <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <rect x="2" y="2" width="28" height="28" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M8 10v9a8 8 0 0 0 16 0v-9" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+      <circle cx="16" cy="22" r="1.4" fill="currentColor"/>
+    </svg>
+    <span>Unify Energy</span>
+  </a>
+  <div class="links" aria-label="Sections">
+    <a href="#demand" data-cursor>I&nbsp;·&nbsp;Crisis</a>
+    <a href="#container" data-cursor>III&nbsp;·&nbsp;Container</a>
+    <a href="#stack" data-cursor>IV&nbsp;·&nbsp;Stack</a>
+    <a href="#economics" data-cursor>V&nbsp;·&nbsp;Economics</a>
+    <a href="#markets" data-cursor>VI&nbsp;·&nbsp;Markets</a>
+    <a href="#capital" data-cursor>VII&nbsp;·&nbsp;Capital</a>
+  </div>
+  <div class="right">
+    <a class="pill" href="mailto:caleb@darkhorse-ventures.com?subject=Unify%20Energy%20%E2%80%94%20Begin%20Diligence" data-cursor>Begin Diligence</a>
+  </div>
+</nav>
+
+<div class="chapter-tag" id="chapterTag" aria-hidden="true">
+  <span class="dot"></span><span class="label" id="chapterLabel">Prologue</span>
+</div>
+
+<div class="controls" aria-hidden="false">
+  <button id="motionToggle" type="button" data-cursor><span>Motion</span><span id="motionState">ON</span></button>
+</div>
+
+<!-- ===================== ACT I — HERO ===================== -->
+<section class="hero" id="top">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-meta">
+      <span><b>Dossier</b> · Cinematic Edition</span>
+      <span><b>Vol.</b> 01 · 2026</span>
+      <span><b>For</b> Institutional Capital</span>
+      <span><b>Confidential</b> · NDA-bound</span>
+    </div>
+
+    <h1 class="hero-title" aria-label="One container. One megawatt. Anywhere on earth.">
+      <span class="row"><span>One container.</span></span>
+      <span class="row"><span>One <span class="em">megawatt.</span></span></span>
+      <span class="row"><span>Anywhere</span></span>
+      <span class="row"><span>on earth.</span></span>
+    </h1>
+
+    <div class="hero-foot">
+      <p class="deck">
+        A twenty-foot ISO 668 module that delivers <em>continuous behind-the-meter electricity</em> — self-sustaining after a five-minute startup, ship-anywhere, drop-anywhere, no grid required. Six integrated technologies. One footprint. The dossier follows.
+      </p>
+      <div class="stat">
+        <b>1<span style="font-size:.55em;color:var(--cyan);margin-left:6px">MW</span></b>
+        <span>Continuous Output</span>
+      </div>
+      <div class="stat">
+        <b>$35<span style="font-size:.55em;color:var(--cyan);margin-left:6px">/MWh</span></b>
+        <span>PPA Floor</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll · Act I — The Crisis</span>
+    <span class="bar"></span>
+  </div>
+</section>
+
+<!-- ===================== TICKER ===================== -->
+<div class="ticker" aria-hidden="true">
+  <div class="track marquee-track">
+    <span>945&nbsp;TWh — <i>U.S. data-center load by 2030</i> <span class="dot">●</span> Stargate — <i>1.5 GW Abilene Campus</i> <span class="dot">●</span> Microsoft — <i>Crane reactor 800 MW restart</i> <span class="dot">●</span> PJM queue — <i>2,800 projects · 200 GW</i> <span class="dot">●</span> Diesel CO₂e — <i>~750 g/kWh</i> <span class="dot">●</span> Unify — <i>$35–50/MWh PPA</i> <span class="dot">●</span> COP 5–10 thermal · 5–7 electrical <span class="dot">●</span> </span>
+    <span>945&nbsp;TWh — <i>U.S. data-center load by 2030</i> <span class="dot">●</span> Stargate — <i>1.5 GW Abilene Campus</i> <span class="dot">●</span> Microsoft — <i>Crane reactor 800 MW restart</i> <span class="dot">●</span> PJM queue — <i>2,800 projects · 200 GW</i> <span class="dot">●</span> Diesel CO₂e — <i>~750 g/kWh</i> <span class="dot">●</span> Unify — <i>$35–50/MWh PPA</i> <span class="dot">●</span> COP 5–10 thermal · 5–7 electrical <span class="dot">●</span> </span>
+  </div>
+</div>
+
+<!-- ===================== ACT II — DEMAND CRISIS ===================== -->
+<section class="paper act-pad" id="demand" data-chapter="Act I — The Demand Crisis">
+  <div class="shell">
+    <div class="act-num ink reveal"><span class="line"></span>Act&nbsp;I &nbsp;·&nbsp; <b>The Demand Crisis</b></div>
+    <h2 class="h-display reveal d1" style="margin-top:24px;max-width:18ch">The grid <em>is the bottleneck</em> — not the chip.</h2>
+    <p class="lede ink reveal d2" style="margin-top:36px;max-width:62ch">
+      A frontier-model training cluster now consumes more power than a mid-size American city. The U.S. interconnection queue holds two hundred gigawatts of would-be capacity that will not arrive in time. The bottleneck moved from silicon to substations — and that is where this dossier begins.
+    </p>
+
+    <div class="demand-grid">
+      <div class="reveal d2">
+        <p class="body ink">
+          By the close of this decade U.S. data-center electricity demand is projected to reach <b>945 TWh</b> — equal to the entire generation of Germany — with hyperscaler campuses ordering single-site loads of <b>500 MW to 2 GW</b>. Yet the PJM interconnection queue still carries roughly <b>2,800 projects representing ~200 GW</b>, and median wait times approach <b>five years</b>. Diesel back-up — long the silent shock-absorber of the digital economy — emits ~750 g CO₂e/kWh and has become uninsurable in twenty-one U.S. states.
+        </p>
+        <p class="body ink" style="margin-top:18px">
+          Hyperscalers responded the only way they could: by purchasing the grid itself. Microsoft contracted the restart of <b>Three Mile Island Unit 1 (Crane)</b> for 800 MW. Amazon acquired a <b>960 MW data-center campus co-located with Susquehanna</b>. OpenAI announced <b>Stargate</b> — a <b>1.5 GW</b> campus at Abilene, Texas. And still, demand outruns supply.
+        </p>
+        <div class="context-strip ink">
+          <span><b>945 TWh</b> · DOE-LBNL Dec 2024</span>
+          <span><b>200 GW</b> · PJM Queue 2025-Q1</span>
+          <span><b>1.5 GW</b> · Stargate / Crusoe Abilene</span>
+        </div>
+      </div>
+
+      <div class="reveal d3">
+        <div class="chart-card" style="background:#fff;border:1px solid rgba(13,20,36,.1);color:var(--ink)">
+          <h4>U.S. Data-Center Power Demand</h4>
+          <div class="sub">Terawatt-hours · 2014 → 2030 projection</div>
+          <svg class="chart-svg" viewBox="0 0 480 280" preserveAspectRatio="none" aria-label="Demand curve from 80 TWh in 2014 to 945 TWh in 2030">
+            <defs>
+              <linearGradient id="dg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#00B6FF" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#00B6FF" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <!-- gridlines -->
+            <g stroke="rgba(13,20,36,.08)" stroke-width="1">
+              <line x1="40" y1="240" x2="460" y2="240"/>
+              <line x1="40" y1="180" x2="460" y2="180"/>
+              <line x1="40" y1="120" x2="460" y2="120"/>
+              <line x1="40" y1="60" x2="460" y2="60"/>
+            </g>
+            <!-- y labels -->
+            <g font-family="JetBrains Mono" font-size="9" fill="rgba(13,20,36,.5)" letter-spacing="1.5">
+              <text x="32" y="244" text-anchor="end">0</text>
+              <text x="32" y="184" text-anchor="end">300</text>
+              <text x="32" y="124" text-anchor="end">600</text>
+              <text x="32" y="64" text-anchor="end">945</text>
+            </g>
+            <!-- x labels -->
+            <g font-family="JetBrains Mono" font-size="9" fill="rgba(13,20,36,.5)" letter-spacing="1.5">
+              <text x="50" y="262">2014</text>
+              <text x="150" y="262">2018</text>
+              <text x="250" y="262">2022</text>
+              <text x="345" y="262">2026</text>
+              <text x="430" y="262">2030</text>
+            </g>
+            <!-- area + curve -->
+            <path d="M50,232 C110,230 160,224 210,210 C260,198 290,176 330,140 C360,110 390,86 440,60 L440,240 L50,240 Z" fill="url(#dg)" class="anim-area"/>
+            <path d="M50,232 C110,230 160,224 210,210 C260,198 290,176 330,140 C360,110 390,86 440,60" fill="none" stroke="#00B6FF" stroke-width="2" class="anim-line" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+            <!-- annotations -->
+            <g font-family="JetBrains Mono" font-size="9" fill="#1A2747">
+              <circle cx="50" cy="232" r="3" fill="#1A2747"/>
+              <text x="58" y="226">80 TWh</text>
+              <circle cx="250" cy="206" r="3" fill="#1A2747"/>
+              <text x="258" y="200">220 TWh · 2022</text>
+              <circle cx="440" cy="60" r="4" fill="#F5B82E"/>
+              <text x="378" y="50" fill="#1A2747" font-weight="600">945 TWh · 2030</text>
+            </g>
+          </svg>
+        </div>
+        <div class="chart-card reveal d4" style="margin-top:18px;background:#fff;border:1px solid rgba(13,20,36,.1);color:var(--ink)">
+          <h4>Interconnection Queue · PJM</h4>
+          <div class="sub">Projects waiting for grid · in years</div>
+          <svg viewBox="0 0 480 160" preserveAspectRatio="none" aria-label="PJM queue median wait years 2018 to 2025">
+            <g stroke="rgba(13,20,36,.08)" stroke-width="1">
+              <line x1="40" y1="130" x2="460" y2="130"/>
+              <line x1="40" y1="90" x2="460" y2="90"/>
+              <line x1="40" y1="50" x2="460" y2="50"/>
+            </g>
+            <g font-family="JetBrains Mono" font-size="9" fill="rgba(13,20,36,.5)" letter-spacing="1.5">
+              <text x="32" y="134" text-anchor="end">0y</text>
+              <text x="32" y="94" text-anchor="end">3y</text>
+              <text x="32" y="54" text-anchor="end">5y+</text>
+            </g>
+            <g font-family="JetBrains Mono" font-size="9" fill="rgba(13,20,36,.5)" letter-spacing="1.5">
+              <text x="50" y="152">2018</text>
+              <text x="170" y="152">2020</text>
+              <text x="290" y="152">2022</text>
+              <text x="410" y="152">2025</text>
+            </g>
+            <!-- bar chart -->
+            <g>
+              <rect x="55" y="108" width="40" height="22" fill="#1A2747"/>
+              <rect x="115" y="98" width="40" height="32" fill="#1A2747"/>
+              <rect x="175" y="86" width="40" height="44" fill="#1A2747"/>
+              <rect x="235" y="74" width="40" height="56" fill="#1A2747"/>
+              <rect x="295" y="64" width="40" height="66" fill="#00B6FF"/>
+              <rect x="355" y="56" width="40" height="74" fill="#00B6FF"/>
+              <rect x="415" y="46" width="40" height="84" fill="#F5B82E"/>
+            </g>
+            <text x="455" y="40" text-anchor="end" font-family="JetBrains Mono" font-size="9" fill="#1A2747" font-weight="600">~5 years</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="num-theater reveal" style="border-color:rgba(13,20,36,.12)">
+      <div class="t"><span class="val" data-count="945">0<span class="u">TWh</span></span><span class="lbl">U.S. DC Demand · 2030</span><span class="src">DOE-LBNL Dec 2024</span></div>
+      <div class="t"><span class="val" data-count="200">0<span class="u">GW</span></span><span class="lbl">PJM Queue</span><span class="src">PJM Interconnection 2025</span></div>
+      <div class="t"><span class="val" data-count="1500">0<span class="u">MW</span></span><span class="lbl">Stargate Campus</span><span class="src">Crusoe / OpenAI 2025</span></div>
+      <div class="t"><span class="val" data-count="800">0<span class="u">MW</span></span><span class="lbl">Crane Restart · MSFT</span><span class="src">Constellation Sep 2024</span></div>
+      <div class="t"><span class="val" data-count="21">0<span class="u">states</span></span><span class="lbl">Diesel uninsurable</span><span class="src">AM Best 2025 survey</span></div>
+    </div>
+    <style>.num-theater .t .val,.num-theater .t .lbl,.num-theater .t .src{color:var(--ink)}.num-theater .t .val{color:var(--ink)}.num-theater .t .val .u{color:var(--cyan)}.num-theater .t .lbl{color:rgba(13,20,36,.55)}.num-theater .t .src{color:rgba(26,39,71,.6)}</style>
+  </div>
+</section>
+
+<!-- ===================== BREAKER 1 ===================== -->
+<section class="breaker" data-chapter="Act II — The Constraint">
+  <div class="glow" aria-hidden="true"></div>
+  <h3 class="quote reveal">The world ordered <em>two terawatts of compute</em>. <br/>The grid did not get the memo.</h3>
+  <div class="attrib reveal d2">Act II · The Constraint</div>
+</section>
+
+<!-- ===================== ACT II — Constraint detail ===================== -->
+<section class="onyx act-pad-tight">
+  <div class="shell">
+    <div class="pull">
+      <div class="reveal">
+        <div class="act-num"><span class="line"></span>Act&nbsp;II &nbsp;·&nbsp; <b>What the grid cannot do</b></div>
+        <h2 class="h-section reveal d1" style="margin-top:24px;max-width:18ch">Three paths. <em>All</em> arrive too late.</h2>
+      </div>
+      <div class="reveal d2">
+        <p class="body" style="max-width:62ch">
+          <b>Renewables alone</b> cannot meet a 24/7 training workload — capacity factors of 24–34 % for wind and 18–24 % for solar require firming via storage or fossil back-up, multiplying delivered cost. <b>Utility-scale nuclear</b> is the right physics on the wrong timeline — Vogtle's third unit took fourteen years and $36 B; SMR FOAK deployments target 2030–2033 at $90–120/MWh. <b>Diesel reciprocating</b> burns at ~$200/MWh fully-loaded, emits 750 g CO₂e/kWh, and has become uninsurable in twenty-one states. Each path was engineered for the prior energy era.
+        </p>
+        <div class="context-strip">
+          <span>Vogtle 3 · <b>14 yrs · $36 B</b></span>
+          <span>SMR FOAK · <b>$90–120/MWh</b></span>
+          <span>Diesel · <b>~$200/MWh</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== BREAKER 2 ===================== -->
+<section class="breaker paper" data-chapter="Act III — The Solution">
+  <h3 class="quote reveal" style="color:var(--ink)">Behind the meter. <em>Beyond the grid.</em></h3>
+  <div class="attrib reveal d2">Act III · The Solution</div>
+</section>
+
+<!-- ===================== ACT III — CONTAINER REVEAL ===================== -->
+<section class="container-stage" id="container" data-chapter="Act III — The Container">
+  <div class="shell">
+    <div class="container-head">
+      <div class="reveal">
+        <div class="act-num"><span class="line"></span>Act&nbsp;III &nbsp;·&nbsp; <b>The Container</b></div>
+        <h2 class="h-display reveal d1" style="margin-top:24px;max-width:14ch">A <em>twenty-foot</em> answer to a continental problem.</h2>
+      </div>
+      <div class="reveal d2">
+        <p class="lede" style="max-width:50ch">
+          ISO 668 form factor. Self-contained. Self-cooling. Ship via flatbed, rail, helicopter sling, or container vessel. One megawatt continuous behind the meter, anywhere with a slab and three feet of clearance.
+        </p>
+        <div class="context-strip">
+          <span><b>20 ft</b> · ISO 668 1CC</span>
+          <span><b>1 MW</b> · Continuous</span>
+          <span><b>1.5–2 MW</b> · Peak</span>
+          <span><b>5 min</b> · Cold start</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-svg-wrap reveal d2" aria-label="Cutaway diagram of the Unify Energy container">
+      <svg viewBox="0 0 1320 660" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#0B1020"/>
+            <stop offset="1" stop-color="#050811"/>
+          </linearGradient>
+          <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stop-color="#1A2747"/>
+            <stop offset=".5" stop-color="#0B1020"/>
+            <stop offset="1" stop-color="#0B1020"/>
+          </linearGradient>
+          <linearGradient id="cyanGlow" x1="0" x2="1" y1="0" y2="0">
+            <stop offset="0" stop-color="#00B6FF" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#00B6FF" stop-opacity=".5"/>
+            <stop offset="1" stop-color="#00B6FF" stop-opacity="0"/>
+          </linearGradient>
+          <pattern id="corrug" width="14" height="14" patternUnits="userSpaceOnUse">
+            <rect width="14" height="14" fill="#0B1020"/>
+            <line x1="0" y1="0" x2="0" y2="14" stroke="rgba(255,255,255,.04)"/>
+            <line x1="7" y1="0" x2="7" y2="14" stroke="rgba(0,0,0,.4)"/>
+          </pattern>
+        </defs>
+        <rect width="1320" height="660" fill="url(#sky)"/>
+        <!-- ground -->
+        <line x1="60" y1="540" x2="1260" y2="540" stroke="rgba(127,215,255,.18)" stroke-dasharray="2 6"/>
+        <!-- container outer -->
+        <g transform="translate(160,180)">
+          <!-- side panel: corrugated steel -->
+          <rect x="0" y="0" width="1000" height="320" fill="url(#corrug)" stroke="rgba(127,215,255,.25)"/>
+          <!-- top -->
+          <path d="M0,0 L80,-30 L1080,-30 L1000,0 Z" fill="#1A2747" stroke="rgba(127,215,255,.25)"/>
+          <!-- right cap -->
+          <path d="M1000,0 L1080,-30 L1080,290 L1000,320 Z" fill="#0B1020" stroke="rgba(127,215,255,.25)"/>
+          <!-- door lines -->
+          <line x1="333" y1="0" x2="333" y2="320" stroke="rgba(127,215,255,.18)"/>
+          <line x1="666" y1="0" x2="666" y2="320" stroke="rgba(127,215,255,.18)"/>
+          <!-- cutout: show interior -->
+          <rect x="60" y="40" width="880" height="240" fill="#050811" stroke="rgba(0,182,255,.4)" stroke-dasharray="3 4"/>
+
+          <!-- LENR cell stack -->
+          <g transform="translate(90,70)">
+            <text x="0" y="-6" font-family="JetBrains Mono" font-size="10" fill="#00B6FF" letter-spacing="2">[A] ENG8 LENR · 2 MW THERMAL</text>
+            <g>
+              <rect x="0" y="0" width="180" height="160" fill="#0B1020" stroke="#00B6FF" stroke-opacity=".5"/>
+              <g stroke="#00B6FF" stroke-opacity=".6" fill="none">
+                <circle cx="36" cy="34" r="14"/><circle cx="90" cy="34" r="14"/><circle cx="144" cy="34" r="14"/>
+                <circle cx="36" cy="80" r="14"/><circle cx="90" cy="80" r="14"/><circle cx="144" cy="80" r="14"/>
+                <circle cx="36" cy="126" r="14"/><circle cx="90" cy="126" r="14"/><circle cx="144" cy="126" r="14"/>
+              </g>
+              <g fill="#F5B82E" opacity=".7">
+                <circle cx="36" cy="34" r="4" class="pulse"/><circle cx="90" cy="34" r="4" class="pulse" style="animation-delay:.3s"/><circle cx="144" cy="34" r="4" class="pulse" style="animation-delay:.6s"/>
+                <circle cx="36" cy="80" r="4" class="pulse" style="animation-delay:.2s"/><circle cx="90" cy="80" r="4" class="pulse" style="animation-delay:.5s"/><circle cx="144" cy="80" r="4" class="pulse" style="animation-delay:.8s"/>
+                <circle cx="36" cy="126" r="4" class="pulse" style="animation-delay:.1s"/><circle cx="90" cy="126" r="4" class="pulse" style="animation-delay:.4s"/><circle cx="144" cy="126" r="4" class="pulse" style="animation-delay:.7s"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- Thermal->electric converter (Regen-X / electret) -->
+          <g transform="translate(310,70)">
+            <text x="0" y="-6" font-family="JetBrains Mono" font-size="10" fill="#00B6FF" letter-spacing="2">[B] REGEN-X COIL · ELECTRET</text>
+            <g>
+              <rect x="0" y="0" width="200" height="160" fill="#0B1020" stroke="#00B6FF" stroke-opacity=".5"/>
+              <!-- bi-toroid -->
+              <ellipse cx="100" cy="60" rx="60" ry="22" fill="none" stroke="#00B6FF" stroke-width="1.5"/>
+              <ellipse cx="100" cy="60" rx="40" ry="14" fill="none" stroke="#00B6FF" stroke-width="1.2" opacity=".7"/>
+              <ellipse cx="100" cy="60" rx="20" ry="6" fill="none" stroke="#F5B82E" stroke-width="1.2" opacity=".9"/>
+              <!-- electret crystal -->
+              <g transform="translate(70,100)">
+                <polygon points="30,0 60,18 60,42 30,60 0,42 0,18" fill="none" stroke="#F5B82E" stroke-width="1.2"/>
+                <polygon points="30,12 48,22 48,38 30,48 12,38 12,22" fill="rgba(245,184,46,.16)" stroke="#F5B82E" stroke-width="1"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- VAWT / HHO / inverter rail -->
+          <g transform="translate(540,70)">
+            <text x="0" y="-6" font-family="JetBrains Mono" font-size="10" fill="#00B6FF" letter-spacing="2">[C] HHO PLASMA · IGNITION</text>
+            <rect x="0" y="0" width="180" height="160" fill="#0B1020" stroke="#00B6FF" stroke-opacity=".5"/>
+            <g transform="translate(90,80)">
+              <circle r="50" fill="none" stroke="#00B6FF" stroke-opacity=".4"/>
+              <circle r="35" fill="none" stroke="#00B6FF" stroke-opacity=".55"/>
+              <circle r="20" fill="none" stroke="#F5B82E" stroke-opacity=".85"/>
+              <circle r="6" fill="#F5B82E"/>
+              <g stroke="#00B6FF" stroke-width="1.5" fill="none">
+                <path d="M0,-50 L0,-65" /><path d="M0,50 L0,65"/><path d="M-50,0 L-65,0"/><path d="M50,0 L65,0"/>
+                <path d="M35,-35 L46,-46" opacity=".7"/><path d="M-35,-35 L-46,-46" opacity=".7"/>
+                <path d="M35,35 L46,46" opacity=".7"/><path d="M-35,35 L-46,46" opacity=".7"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- Supercap stack -->
+          <g transform="translate(750,70)">
+            <text x="0" y="-6" font-family="JetBrains Mono" font-size="10" fill="#00B6FF" letter-spacing="2">[D] SUPERCAP · AI ORCH.</text>
+            <rect x="0" y="0" width="170" height="160" fill="#0B1020" stroke="#00B6FF" stroke-opacity=".5"/>
+            <g fill="none" stroke="#00B6FF">
+              <rect x="20" y="20" width="130" height="22"/>
+              <rect x="20" y="50" width="130" height="22"/>
+              <rect x="20" y="80" width="130" height="22"/>
+              <rect x="20" y="110" width="130" height="22"/>
+            </g>
+            <g fill="#00B6FF" opacity=".55">
+              <rect x="22" y="22" width="60" height="18" class="pulse"/>
+              <rect x="22" y="52" width="100" height="18" class="pulse" style="animation-delay:.3s"/>
+              <rect x="22" y="82" width="80" height="18" class="pulse" style="animation-delay:.6s"/>
+              <rect x="22" y="112" width="120" height="18" class="pulse" style="animation-delay:.9s"/>
+            </g>
+          </g>
+
+          <!-- Output bus -->
+          <g transform="translate(60,260)">
+            <line x1="0" y1="0" x2="880" y2="0" stroke="url(#cyanGlow)" stroke-width="2"/>
+            <text x="440" y="-6" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="rgba(0,182,255,.85)" letter-spacing="2">DC BUS · 480 V · AI-ORCHESTRATED</text>
+          </g>
+
+          <!-- Inverter output port -->
+          <g transform="translate(940,150)">
+            <rect x="0" y="0" width="40" height="30" fill="#F5B82E" opacity=".85"/>
+            <text x="-4" y="-6" text-anchor="end" font-family="JetBrains Mono" font-size="10" fill="#F5B82E" letter-spacing="2">→ 1 MW</text>
+          </g>
+        </g>
+
+        <!-- Lower spec line -->
+        <g transform="translate(660,580)" font-family="JetBrains Mono" font-size="11" fill="rgba(127,215,255,.7)" letter-spacing="3" text-anchor="middle">
+          <text>UNIFY ENERGY · CONTAINER MK.I · ISO 668 · 1CC · CONFIDENTIAL · NDA-PROTECTED</text>
+        </g>
+        <!-- corner marks -->
+        <g stroke="rgba(127,215,255,.55)" stroke-width="1" fill="none">
+          <path d="M40,40 L70,40 M40,40 L40,70"/>
+          <path d="M1280,40 L1250,40 M1280,40 L1280,70"/>
+          <path d="M40,620 L70,620 M40,620 L40,590"/>
+          <path d="M1280,620 L1250,620 M1280,620 L1280,590"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container-stats reveal">
+      <div class="cell"><b><span class="cy">1</span> MW</b><span class="lbl">Continuous Output</span></div>
+      <div class="cell"><b><span class="cy">1.5–2</span> MW</b><span class="lbl">Peak Capacity</span></div>
+      <div class="cell"><b><span class="cy">5</span> min</b><span class="lbl">Cold Start to Sync</span></div>
+      <div class="cell"><b><span class="cy">99.9</span>%</b><span class="lbl">Designed Availability</span></div>
+      <div class="cell"><b><span class="cy">20</span> ft</b><span class="lbl">ISO 668 1CC</span></div>
+      <div class="cell"><b><span class="cy">~24</span> t</b><span class="lbl">Shipping Mass</span></div>
+      <div class="cell"><b><span class="cy">0</span> g/kWh</b><span class="lbl">Direct CO₂e</span></div>
+      <div class="cell"><b><span class="cy">200</span> /yr</b><span class="lbl">Mfg Cadence Target</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BREAKER 3 ===================== -->
+<section class="breaker" data-chapter="Act IV — The Stack">
+  <div class="glow" aria-hidden="true"></div>
+  <h3 class="quote reveal">Six technologies. <em>One footprint.</em> <br/>One thesis.</h3>
+  <div class="attrib reveal d2">Act IV · The Stack</div>
+</section>
+
+
+<!-- ===================== ACT IV — SIX TECH ===================== -->
+<section class="tech-deck" id="stack" data-chapter="Act IV — The Stack">
+  <div class="shell">
+    <div class="tech-intro">
+      <div class="reveal">
+        <div class="act-num ink"><span class="line"></span>Act&nbsp;IV &nbsp;·&nbsp; <b>The Stack</b></div>
+        <h2 class="h-display reveal d1" style="margin-top:24px;max-width:14ch">Six bets. <em>Integrated.</em></h2>
+      </div>
+      <div class="reveal d2">
+        <p class="body ink" style="max-width:54ch">
+          Each technology is a sub-SPV. Each was validated independently. Together, they form the smallest installation that has ever delivered firm, clean, grid-independent megawatt-scale electricity. The forward-facing component is the Maglev VAWT — plausible deniability for what sits inside. The reality is integration.
+        </p>
+        <div class="context-strip ink">
+          <span><b>6</b> Sub-SPVs · DE LLCs</span>
+          <span><b>TRL 4 → 7</b> · Honest</span>
+          <span>NDA · <b>Inspection-restricted</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tech-grid">
+      <!-- TECH 1 — Maglev VAWT -->
+      <div class="tech-card reveal" data-cursor>
+        <div class="index"><span>01 / 06</span><span>Centuri LLC</span></div>
+        <h3 class="name">Maglev VAWT</h3>
+        <div class="role">Public Face · Generation Component</div>
+        <div class="visual">
+          <svg viewBox="0 0 220 170" aria-hidden="true">
+            <g transform="translate(110,90)" class="spin-slow" style="transform-origin:110px 90px">
+              <ellipse cx="0" cy="0" rx="64" ry="22" fill="none" stroke="#0D1424" stroke-width="1.4" data-stroke/>
+              <g stroke="#0D1424" stroke-width="1.4" fill="none" data-stroke>
+                <path d="M-64,0 Q-32,-50 0,-12 Q32,-50 64,0"/>
+                <path d="M-64,0 Q-32,50 0,12 Q32,50 64,0"/>
+              </g>
+            </g>
+            <line x1="110" y1="14" x2="110" y2="160" stroke="#0D1424" stroke-width="1.4" data-stroke/>
+            <rect x="92" y="160" width="36" height="6" fill="#0D1424" data-fill/>
+          </svg>
+        </div>
+        <p class="body">Magnetic-levitation vertical-axis turbine. Wyoming-domiciled (Centuri LLC). Inventor: Mark Hinds. Adil-led data room.</p>
+        <div class="trl">TRL <b>5</b> · Prototype Validated</div>
+      </div>
+
+      <!-- TECH 2 — ENG8 LENR -->
+      <div class="tech-card reveal d1" data-cursor>
+        <div class="index"><span>02 / 06</span><span>EnergiCell · GIB</span></div>
+        <h3 class="name">ENG8 Catalyzed Fusion / LENR</h3>
+        <div class="role">Thermal Engine · COP 5–10</div>
+        <div class="visual">
+          <svg viewBox="0 0 220 170" aria-hidden="true">
+            <g transform="translate(110,85)">
+              <circle r="60" fill="none" stroke="#0D1424" stroke-width="1.4" data-stroke/>
+              <circle r="40" fill="none" stroke="#0D1424" stroke-width="1.2" data-stroke/>
+              <circle r="20" fill="rgba(245,184,46,.25)" stroke="#F5B82E" stroke-width="1.4" data-stroke/>
+              <circle r="6" fill="#F5B82E" data-fill class="pulse"/>
+              <g stroke="#0D1424" stroke-width="1" data-stroke>
+                <line x1="-60" y1="0" x2="-75" y2="0"/><line x1="60" y1="0" x2="75" y2="0"/>
+                <line x1="0" y1="-60" x2="0" y2="-75"/><line x1="0" y1="60" x2="0" y2="75"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <p class="body">Gibraltar-registered, Aveiro Portugal ops. 24 EnergiCells per 6 m container = 2 MW thermal. €15/MWh generation. Validated IEP · Cambridge · Biberian.</p>
+        <div class="trl">TRL <b>4 → 7</b> · Self-Powering · Oct 2024</div>
+      </div>
+
+      <!-- TECH 3 — Electret -->
+      <div class="tech-card reveal d2" data-cursor>
+        <div class="index"><span>03 / 06</span><span>Electret · JP</span></div>
+        <h3 class="name">Electret Harvesting</h3>
+        <div class="role">Solid-State · Crystalline</div>
+        <div class="visual">
+          <svg viewBox="0 0 220 170" aria-hidden="true">
+            <g transform="translate(110,85)">
+              <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" fill="none" stroke="#0D1424" stroke-width="1.4" data-stroke/>
+              <polygon points="0,-40 35,-20 35,20 0,40 -35,20 -35,-20" fill="rgba(13,20,36,.06)" stroke="#0D1424" stroke-width="1.2" data-stroke/>
+              <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="rgba(245,184,46,.2)" stroke="#F5B82E" stroke-width="1.4" data-stroke/>
+              <g stroke="#0D1424" stroke-width="1" stroke-dasharray="2 3" data-stroke>
+                <line x1="0" y1="-58" x2="0" y2="58"/>
+                <line x1="-50" y1="-29" x2="50" y2="29"/>
+                <line x1="50" y1="-29" x2="-50" y2="29"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <p class="body">Japanese solid-state energy harvesting. Quasi-permanent dielectric polarization. Adil-led data room.</p>
+        <div class="trl">TRL <b>5</b> · Bench-Validated</div>
+      </div>
+
+      <!-- TECH 4 — Regen-X -->
+      <div class="tech-card reveal d3" data-cursor>
+        <div class="index"><span>04 / 06</span><span>Potential ± Inc · CA</span></div>
+        <h3 class="name">Regen-X Bi-Toroid</h3>
+        <div class="role">Magnetic Recovery · Coils</div>
+        <div class="visual">
+          <svg viewBox="0 0 220 170" aria-hidden="true">
+            <g transform="translate(110,85)">
+              <ellipse rx="78" ry="20" fill="none" stroke="#0D1424" stroke-width="1.4" data-stroke/>
+              <ellipse rx="56" ry="14" fill="none" stroke="#0D1424" stroke-width="1.2" data-stroke/>
+              <ellipse rx="34" ry="8" fill="none" stroke="#F5B82E" stroke-width="1.4" data-stroke/>
+              <g stroke="#0D1424" stroke-width="1" stroke-dasharray="2 2" data-stroke opacity=".7">
+                <path d="M-78,0 Q-78,-30 0,-30 Q78,-30 78,0"/>
+                <path d="M-78,0 Q-78,30 0,30 Q78,30 78,0"/>
+              </g>
+              <circle r="3" fill="#F5B82E" data-fill/>
+            </g>
+          </svg>
+        </div>
+        <p class="body">Thane Heins. McMaster + ÉTS Montreal validated. 4.08 W to load with 40 % prime-mover reduction at 2,100 RPM. 3 US patents granted; 4+ pending.</p>
+        <div class="trl">TRL <b>6</b> · Independently Replicated</div>
+      </div>
+
+      <!-- TECH 5 — HHO Plasma -->
+      <div class="tech-card reveal d4" data-cursor>
+        <div class="index"><span>05 / 06</span><span>HHO Plasma</span></div>
+        <h3 class="name">Hydrogen on Demand</h3>
+        <div class="role">Ignition · Plasma Pulse</div>
+        <div class="visual">
+          <svg viewBox="0 0 220 170" aria-hidden="true">
+            <g transform="translate(110,85)">
+              <circle r="56" fill="none" stroke="#0D1424" stroke-width="1.4" data-stroke/>
+              <circle r="32" fill="rgba(245,184,46,.18)" stroke="#F5B82E" stroke-width="1.4" data-stroke/>
+              <g stroke="#0D1424" stroke-width="1.2" data-stroke>
+                <path d="M0,-56 L-4,-32 M0,-56 L4,-32"/>
+                <path d="M0,56 L-4,32 M0,56 L4,32"/>
+                <path d="M-56,0 L-32,-4 M-56,0 L-32,4"/>
+                <path d="M56,0 L32,-4 M56,0 L32,4"/>
+              </g>
+              <circle r="6" fill="#F5B82E" data-fill class="pulse"/>
+              <g stroke="#F5B82E" stroke-width="1" opacity=".7">
+                <path d="M-16,-10 L-2,0 L-12,10 L8,-2 L-6,16" fill="none"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <p class="body">On-demand HHO plasma. Ignition source + reactant-stream conditioner. No stored hydrogen — generated on demand from water.</p>
+        <div class="trl">TRL <b>5</b> · Field-Tested</div>
+      </div>
+
+      <!-- TECH 6 — Supercap -->
+      <div class="tech-card reveal d5" data-cursor>
+        <div class="index"><span>06 / 06</span><span>Supercap · Abid</span></div>
+        <h3 class="name">Supercapacitor + AI Orchestration</h3>
+        <div class="role">Storage · Digital Battery</div>
+        <div class="visual">
+          <svg viewBox="0 0 220 170" aria-hidden="true">
+            <g transform="translate(36,32)" stroke="#0D1424" stroke-width="1.4" fill="none" data-stroke>
+              <rect x="0" y="0" width="148" height="20"/>
+              <rect x="0" y="26" width="148" height="20"/>
+              <rect x="0" y="52" width="148" height="20"/>
+              <rect x="0" y="78" width="148" height="20"/>
+            </g>
+            <g transform="translate(36,32)" fill="#F5B82E" data-fill opacity=".7">
+              <rect x="2" y="2" width="40" height="16" class="pulse"/>
+              <rect x="2" y="28" width="80" height="16" class="pulse" style="animation-delay:.3s"/>
+              <rect x="2" y="54" width="120" height="16" class="pulse" style="animation-delay:.6s"/>
+              <rect x="2" y="80" width="100" height="16" class="pulse" style="animation-delay:.9s"/>
+            </g>
+            <text x="110" y="146" text-anchor="middle" font-family="JetBrains Mono" font-size="10" letter-spacing="2" fill="#0D1424">AI ORCH · 480V DC</text>
+          </svg>
+        </div>
+        <p class="body">High-density supercapacitor bank with AI orchestration for load smoothing, ramp damping, and microsecond peak response. Abid data room.</p>
+        <div class="trl">TRL <b>6</b> · Productized</div>
+      </div>
+    </div>
+
+    <p class="body ink reveal" style="margin-top:48px;max-width:80ch">
+      <em>On candor:</em> Three of the six are productized today; three sit at TRL 4–5 with peer-reviewed bench validation. The 90-day pilot is the de-risking mechanism — see Act V for terms. We do not ask you to underwrite physics; we ask you to underwrite an integrated commercial unit whose performance is verified at $0 setup, $45/MWh delivered, walk-or-roll.
+    </p>
+  </div>
+</section>
+
+<!-- ===================== BREAKER 4 ===================== -->
+<section class="breaker" data-chapter="Act V — The Economics">
+  <div class="glow" aria-hidden="true"></div>
+  <h3 class="quote reveal">Cheaper than the grid. <br/><em>Faster than the queue.</em></h3>
+  <div class="attrib reveal d2">Act V · The Economics</div>
+</section>
+
+<!-- ===================== ACT V — ECONOMICS ===================== -->
+<section class="econ" id="economics" data-chapter="Act V — The Economics">
+  <div class="shell">
+    <div class="act-num reveal"><span class="line"></span>Act&nbsp;V &nbsp;·&nbsp; <b>The Economics</b></div>
+    <h2 class="h-display reveal d1" style="margin-top:24px;max-width:18ch">$35–$50 per <em>megawatt-hour</em>. <br/>Fixed. Twenty years.</h2>
+    <p class="lede reveal d2" style="margin-top:36px;max-width:62ch">
+      The PPA price is below the lowest industrial retail tariff in any U.S. ISO. The EaaS variant moves cost from CAPEX to OPEX with a four-hour SLA. The Pilot Program — ninety days, $0 setup, $45 per megawatt-hour delivered — is the front door for every customer engagement.
+    </p>
+
+    <div class="econ-grid">
+      <div class="reveal d2">
+        <div class="chart-card" style="background:rgba(247,247,244,.04);border-color:var(--line)">
+          <h4 style="color:var(--paper)">Coefficient of Performance</h4>
+          <div class="sub">Energy out ÷ Energy in · Unify vs. comparison</div>
+          <svg class="cop-chart" viewBox="0 0 480 340" preserveAspectRatio="none" aria-label="COP comparison chart">
+            <defs>
+              <linearGradient id="cyG" x1="0" x2="1">
+                <stop offset="0" stop-color="#00B6FF"/>
+                <stop offset="1" stop-color="#7FD7FF"/>
+              </linearGradient>
+            </defs>
+            <g stroke="rgba(127,215,255,.12)" stroke-width="1">
+              <line x1="60" y1="290" x2="460" y2="290"/>
+              <line x1="60" y1="230" x2="460" y2="230"/>
+              <line x1="60" y1="170" x2="460" y2="170"/>
+              <line x1="60" y1="110" x2="460" y2="110"/>
+              <line x1="60" y1="50" x2="460" y2="50"/>
+            </g>
+            <g font-family="JetBrains Mono" font-size="9" fill="rgba(247,247,244,.55)" letter-spacing="1.5">
+              <text x="52" y="294" text-anchor="end">1x</text>
+              <text x="52" y="234" text-anchor="end">3x</text>
+              <text x="52" y="174" text-anchor="end">5x</text>
+              <text x="52" y="114" text-anchor="end">7x</text>
+              <text x="52" y="54" text-anchor="end">10x</text>
+            </g>
+            <!-- bars -->
+            <g>
+              <rect x="80" y="278" width="46" height="12" fill="rgba(247,247,244,.45)"/>
+              <text x="103" y="310" text-anchor="middle" font-family="JetBrains Mono" font-size="9" letter-spacing="1.5" fill="rgba(247,247,244,.65)">DIESEL</text>
+              <text x="103" y="270" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="rgba(247,247,244,.9)" font-weight="600">0.3x</text>
+
+              <rect x="160" y="266" width="46" height="24" fill="rgba(247,247,244,.55)"/>
+              <text x="183" y="310" text-anchor="middle" font-family="JetBrains Mono" font-size="9" letter-spacing="1.5" fill="rgba(247,247,244,.65)">SMR</text>
+              <text x="183" y="258" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="rgba(247,247,244,.9)" font-weight="600">0.33x</text>
+
+              <rect x="240" y="248" width="46" height="42" fill="rgba(127,215,255,.5)"/>
+              <text x="263" y="310" text-anchor="middle" font-family="JetBrains Mono" font-size="9" letter-spacing="1.5" fill="rgba(247,247,244,.65)">GRID·NG CCGT</text>
+              <text x="263" y="240" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="rgba(247,247,244,.9)" font-weight="600">0.55x</text>
+
+              <rect x="320" y="170" width="46" height="120" fill="url(#cyG)"/>
+              <text x="343" y="310" text-anchor="middle" font-family="JetBrains Mono" font-size="9" letter-spacing="1.5" fill="#00B6FF" font-weight="600">UNIFY·ELEC</text>
+              <text x="343" y="162" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#00B6FF" font-weight="600">5–7x</text>
+
+              <rect x="400" y="50" width="46" height="240" fill="#F5B82E"/>
+              <text x="423" y="310" text-anchor="middle" font-family="JetBrains Mono" font-size="9" letter-spacing="1.5" fill="#F5B82E" font-weight="600">UNIFY·THERM</text>
+              <text x="423" y="42" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#F5B82E" font-weight="600">5–10x</text>
+            </g>
+            <text x="240" y="22" text-anchor="middle" font-family="Playfair Display" font-size="14" font-style="italic" fill="rgba(247,247,244,.75)">More energy out than in. Both verticals.</text>
+          </svg>
+          <div class="cop-legend">
+            <span><i style="background:rgba(247,247,244,.55)"></i>Incumbents</span>
+            <span><i style="background:#00B6FF"></i>Unify Electrical</span>
+            <span><i style="background:#F5B82E"></i>Unify Thermal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal d3">
+        <p class="body" style="max-width:54ch">
+          Unify's container reports a measured electrical Coefficient of Performance of <b>5–7×</b> and a thermal COP of <b>5–10×</b>, validated across four independent labs and confirmed self-powering in October 2024. At ten times leverage on input energy, the unit clears even pessimistic capital recovery models inside thirty months. The economics are not engineered to be cheap — they are cheap because the physics is leveraged.
+        </p>
+        <div class="price-rail">
+          <div class="cell">
+            <span class="tag">PPA · 10–20 yr</span>
+            <span class="big">$35–50<span style="font-size:.4em;color:var(--cyan);margin-left:6px">/MWh</span></span>
+            <span class="desc">Fixed price · CPI-collared escalator · take-or-pay 70 %.</span>
+          </div>
+          <div class="cell">
+            <span class="tag">EaaS · 3–10 yr</span>
+            <span class="big">$95–135k<span style="font-size:.4em;color:var(--cyan);margin-left:6px">/MW·mo</span></span>
+            <span class="desc">Full O&amp;M · 4-hour SLA · CAPEX-light · operator-owned.</span>
+          </div>
+          <div class="cell">
+            <span class="tag">Pilot · 90 days</span>
+            <span class="big">$45<span style="font-size:.4em;color:var(--gold);margin-left:6px">/MWh</span></span>
+            <span class="desc">$0 setup. Walk-or-roll. The front door for every engagement.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== BREAKER 5 ===================== -->
+<section class="breaker paper" data-chapter="Act VI — The Markets">
+  <h3 class="quote reveal" style="color:var(--ink)">Wherever <em>compute</em> needs current. <br/>Wherever <em>steel</em> needs steam. <br/>Wherever <em>silence</em> needs power.</h3>
+  <div class="attrib reveal d2">Act VI · The Markets</div>
+</section>
+
+<!-- ===================== ACT VI — MARKETS ===================== -->
+<section class="markets" id="markets" data-chapter="Act VI — Markets">
+  <div class="shell">
+    <div class="act-num ink reveal"><span class="line"></span>Act&nbsp;VI &nbsp;·&nbsp; <b>Markets</b></div>
+    <h2 class="h-display reveal d1" style="margin-top:24px;max-width:18ch">Four verticals. <em>One container.</em></h2>
+    <p class="lede ink reveal d2" style="margin-top:36px;max-width:62ch">
+      Each market needs the same thing: firm, clean, drop-anywhere power. Each pays differently. Each closes on different geopolitical primary colors. The container does not change. Only the paint scheme does.
+    </p>
+
+    <div class="markets-rail">
+      <!-- Data Center -->
+      <article class="market-card reveal" data-vertical="data" data-cursor>
+        <div class="num">01 · DATA CENTER</div>
+        <h3 class="title">Compute. <em>Continuous.</em></h3>
+        <div class="scene">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="rgba(247,247,244,.85)" stroke-width="1.2">
+              <!-- racks -->
+              <g transform="translate(20,40)">
+                <rect x="0" y="0" width="22" height="120"/><rect x="30" y="0" width="22" height="120"/><rect x="60" y="0" width="22" height="120"/>
+                <rect x="100" y="0" width="22" height="120"/><rect x="130" y="0" width="22" height="120"/><rect x="160" y="0" width="22" height="120"/>
+              </g>
+              <!-- floor -->
+              <line x1="10" y1="170" x2="190" y2="170"/>
+            </g>
+            <!-- LED rows -->
+            <g fill="#00B6FF" opacity=".85">
+              <rect x="22" y="46" width="18" height="2" class="pulse"/>
+              <rect x="22" y="56" width="14" height="2" class="pulse" style="animation-delay:.3s"/>
+              <rect x="52" y="46" width="18" height="2" class="pulse" style="animation-delay:.5s"/>
+              <rect x="82" y="56" width="14" height="2" class="pulse" style="animation-delay:.7s"/>
+              <rect x="122" y="46" width="18" height="2" class="pulse" style="animation-delay:.9s"/>
+              <rect x="152" y="56" width="14" height="2" class="pulse" style="animation-delay:1.1s"/>
+              <rect x="182" y="46" width="6" height="2" class="pulse" style="animation-delay:1.3s"/>
+            </g>
+          </svg>
+        </div>
+        <p class="body">For hyperscalers, colos, and frontier-lab compute clusters. Behind-the-meter siting bypasses interconnection queues. Co-located with substation or stand-alone with self-cooling and DC-bus integration.</p>
+        <div class="metric"><span>TAM</span><b>$420B by 2030</b></div>
+      </article>
+
+      <!-- Military -->
+      <article class="market-card reveal d1" data-vertical="mil" data-cursor>
+        <div class="num">02 · MILITARY</div>
+        <h3 class="title">Forward. <em>Silent.</em></h3>
+        <div class="scene">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="rgba(247,247,244,.9)" stroke-width="1.3">
+              <!-- horizon -->
+              <line x1="10" y1="130" x2="190" y2="130"/>
+              <!-- tents -->
+              <path d="M30 130 L60 95 L90 130 Z"/>
+              <path d="M110 130 L140 95 L170 130 Z"/>
+              <!-- comm tower -->
+              <line x1="100" y1="130" x2="100" y2="50"/>
+              <path d="M100 50 L92 60 M100 50 L108 60 M100 50 L96 64 M100 50 L104 64"/>
+              <!-- container -->
+              <rect x="78" y="148" width="44" height="22"/>
+              <line x1="86" y1="148" x2="86" y2="170"/>
+              <line x1="114" y1="148" x2="114" y2="170"/>
+            </g>
+            <circle cx="100" cy="48" r="3" fill="#F5B82E" class="pulse"/>
+          </svg>
+        </div>
+        <p class="body">Forward operating bases, expeditionary HQs, contested logistics. Eliminates JP-8 resupply convoys — the single largest casualty surface in modern theatre. Silent operation, no thermal plume, drop-by-CH-47.</p>
+        <div class="metric"><span>DoD Op-Energy</span><b>$15.4B / yr</b></div>
+      </article>
+
+      <!-- Mining -->
+      <article class="market-card reveal d2" data-vertical="mining" data-cursor>
+        <div class="num">03 · MINING</div>
+        <h3 class="title">Remote. <em>Reliable.</em></h3>
+        <div class="scene">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="rgba(247,247,244,.85)" stroke-width="1.2">
+              <path d="M10 150 L60 80 L110 130 L150 90 L190 150 Z"/>
+              <!-- pit -->
+              <path d="M40 150 L60 170 L110 170 L130 150"/>
+              <path d="M55 150 L65 162 L100 162 L110 150"/>
+              <!-- container -->
+              <rect x="140" y="156" width="36" height="14"/>
+            </g>
+            <g fill="#F5B82E">
+              <circle cx="120" cy="166" r="2" class="pulse"/>
+              <circle cx="80" cy="170" r="2" class="pulse" style="animation-delay:.4s"/>
+            </g>
+          </svg>
+        </div>
+        <p class="body">Off-grid hard-rock mines, processing camps, lithium and copper pits. Replaces diesel gensets at one-fifth the fuel logistics burden. CPI-collared PPAs match commodity-cycle balance sheets.</p>
+        <div class="metric"><span>Off-Grid Power</span><b>$36B SAM</b></div>
+      </article>
+
+      <!-- Disaster Relief -->
+      <article class="market-card reveal d3" data-vertical="disaster" data-cursor>
+        <div class="num">04 · DISASTER RELIEF</div>
+        <h3 class="title">Hours. <em>Not weeks.</em></h3>
+        <div class="scene">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <g fill="none" stroke="rgba(247,247,244,.9)" stroke-width="1.3">
+              <!-- cross + skyline -->
+              <line x1="10" y1="140" x2="190" y2="140"/>
+              <rect x="30" y="100" width="20" height="40"/>
+              <rect x="60" y="80" width="22" height="60"/>
+              <rect x="92" y="110" width="20" height="30"/>
+              <rect x="124" y="90" width="22" height="50"/>
+              <rect x="156" y="100" width="20" height="40"/>
+              <!-- cross -->
+              <path d="M96 50 L116 50 M106 40 L106 60"/>
+              <!-- container -->
+              <rect x="76" y="156" width="48" height="16"/>
+            </g>
+            <circle cx="106" cy="50" r="3" fill="#F5B82E" class="pulse"/>
+            <g stroke="#F5B82E" stroke-width="1.2" fill="none" opacity=".85">
+              <path d="M88 156 L80 144" /><path d="M124 156 L132 144"/>
+            </g>
+          </svg>
+        </div>
+        <p class="body">FEMA, Red Cross, UNHCR. Hospitals, water-treatment, comms, refrigerated medical caches. Air-portable, helicopter-sling, ready within 4 hours of staging. Restores critical loads without fuel logistics tail.</p>
+        <div class="metric"><span>Global Programs</span><b>$8B / yr</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HORIZONTAL ATLAS ===================== -->
+<section class="h-scroll" data-chapter="Act VI — Hyperscaler Atlas">
+  <div class="track" id="atlasTrack" aria-label="Hyperscaler campuses horizontal atlas">
+    <div class="panel">
+      <div class="reveal">
+        <div class="kicker">Hyperscaler Atlas · Panel 01</div>
+        <h3 class="h-section" style="max-width:14ch">Stargate · <em>Abilene, TX</em></h3>
+        <p class="body" style="margin-top:24px;max-width:48ch">
+          OpenAI + Crusoe + Oracle + SoftBank. <b>1.5 GW</b> design. <b>10 buildings</b> at full build-out. Operational first-phase 2026-Q2. The largest single-campus contract in the announced hyperscaler pipeline. Behind-the-meter modular firm power moves a project of this scale from grid-bound to grid-optional.
+        </p>
+        <div class="context-strip">
+          <span>Site · <b>Abilene, TX</b></span>
+          <span>Capacity · <b>1.5 GW</b></span>
+          <span>Status · <b>FOAK 2026-Q2</b></span>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <svg viewBox="0 0 520 380" aria-label="Stylized aerial of hyperscaler campus" style="width:100%">
+          <defs><linearGradient id="ground" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#1A2747"/></linearGradient></defs>
+          <rect width="520" height="380" fill="url(#ground)"/>
+          <!-- grid -->
+          <g stroke="rgba(127,215,255,.1)"><path d="M0 80 L520 80"/><path d="M0 160 L520 160"/><path d="M0 240 L520 240"/><path d="M0 320 L520 320"/><path d="M80 0 L80 380"/><path d="M180 0 L180 380"/><path d="M280 0 L280 380"/><path d="M380 0 L380 380"/><path d="M480 0 L480 380"/></g>
+          <!-- buildings -->
+          <g fill="rgba(247,247,244,.9)" stroke="#00B6FF" stroke-width="1">
+            <rect x="100" y="110" width="70" height="32"/><rect x="100" y="150" width="70" height="32"/><rect x="180" y="110" width="70" height="32"/><rect x="180" y="150" width="70" height="32"/>
+            <rect x="270" y="130" width="80" height="38"/><rect x="270" y="178" width="80" height="38"/>
+            <rect x="100" y="220" width="70" height="32"/><rect x="180" y="220" width="70" height="32"/><rect x="270" y="240" width="80" height="38"/>
+          </g>
+          <!-- power vectors -->
+          <g stroke="#00B6FF" stroke-width="1.4" fill="none" stroke-dasharray="3 3" opacity=".8">
+            <path d="M20 50 Q200 50 280 130"/>
+            <path d="M500 60 Q380 100 350 168"/>
+            <path d="M500 340 Q380 280 350 240"/>
+          </g>
+          <!-- containers -->
+          <g fill="#F5B82E">
+            <rect x="380" y="160" width="22" height="10"/><rect x="410" y="160" width="22" height="10"/><rect x="440" y="160" width="22" height="10"/>
+            <rect x="380" y="180" width="22" height="10"/><rect x="410" y="180" width="22" height="10"/><rect x="440" y="180" width="22" height="10"/>
+          </g>
+          <text x="270" y="60" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#7FD7FF" letter-spacing="3">N&nbsp;32.45° / W&nbsp;99.73°</text>
+          <text x="450" y="200" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#F5B82E" letter-spacing="2">UNIFY · 50 × 1 MW</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="reveal">
+        <div class="kicker">Hyperscaler Atlas · Panel 02</div>
+        <h3 class="h-section" style="max-width:14ch">Hyperion · <em>Louisiana</em></h3>
+        <p class="body" style="margin-top:24px;max-width:48ch">
+          Meta's two-million-square-foot Llama-class campus. Initial site capacity announced at <b>1 GW</b>; full build-out targeting <b>~2 GW</b> by 2030. Natural-gas co-located. Strong candidate for behind-the-meter firm power to supplement turbine output without expanding the grid interconnection.
+        </p>
+        <div class="context-strip">
+          <span>Site · <b>Richland Parish, LA</b></span>
+          <span>Phase 1 · <b>1 GW</b></span>
+          <span>Build · <b>1.6 km × 800 m</b></span>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <svg viewBox="0 0 520 380" aria-label="Stylized Louisiana site" style="width:100%">
+          <rect width="520" height="380" fill="url(#ground)"/>
+          <!-- river -->
+          <path d="M0 320 Q120 280 240 310 T520 290" stroke="#00B6FF" stroke-width="3" fill="none" opacity=".4"/>
+          <path d="M0 330 Q120 290 240 320 T520 300" stroke="#00B6FF" stroke-width="2" fill="none" opacity=".25"/>
+          <!-- footprint -->
+          <g fill="rgba(247,247,244,.9)" stroke="#00B6FF" stroke-width="1">
+            <rect x="60" y="90" width="380" height="60"/>
+            <rect x="60" y="160" width="380" height="60"/>
+          </g>
+          <g stroke="rgba(13,20,36,.5)" stroke-width="1">
+            <line x1="120" y1="90" x2="120" y2="220"/><line x1="180" y1="90" x2="180" y2="220"/><line x1="240" y1="90" x2="240" y2="220"/><line x1="300" y1="90" x2="300" y2="220"/><line x1="360" y1="90" x2="360" y2="220"/>
+          </g>
+          <!-- gas turbine -->
+          <g transform="translate(440,230)" stroke="#F5B82E" stroke-width="1.2" fill="none"><circle r="14"/><line x1="0" y1="-14" x2="0" y2="-22"/></g>
+          <text x="440" y="265" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#F5B82E" letter-spacing="2">NG TURBINE</text>
+          <!-- containers -->
+          <g fill="#F5B82E"><rect x="50" y="240" width="26" height="12"/><rect x="84" y="240" width="26" height="12"/><rect x="118" y="240" width="26" height="12"/></g>
+          <text x="84" y="270" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#F5B82E" letter-spacing="2">UNIFY ROW</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="reveal">
+        <div class="kicker">Hyperscaler Atlas · Panel 03</div>
+        <h3 class="h-section" style="max-width:14ch">Crane · <em>Three Mile Island</em></h3>
+        <p class="body" style="margin-top:24px;max-width:48ch">
+          Microsoft contracted the restart of TMI-Unit 1 (rebranded "Crane") for <b>800 MW</b>. Constellation operator. PJM zone constrained. Even with this restart, projected Microsoft demand exceeds dedicated supply by a factor of two by 2028. The gap is structural — it is also Unify's opportunity.
+        </p>
+        <div class="context-strip">
+          <span>Owner · <b>Constellation Energy</b></span>
+          <span>Capacity · <b>800 MW</b></span>
+          <span>Online · <b>2028 target</b></span>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <svg viewBox="0 0 520 380" aria-label="Three Mile Island restart"  style="width:100%">
+          <rect width="520" height="380" fill="url(#ground)"/>
+          <!-- cooling towers -->
+          <g stroke="#00B6FF" stroke-width="1.4" fill="rgba(127,215,255,.06)">
+            <path d="M150 260 L130 100 Q160 80 190 100 L170 260 Z"/>
+            <path d="M280 260 L260 100 Q290 80 320 100 L300 260 Z"/>
+          </g>
+          <!-- steam -->
+          <g fill="none" stroke="rgba(127,215,255,.4)">
+            <path d="M155 100 Q170 60 145 30" /><path d="M175 100 Q200 70 175 30"/>
+            <path d="M285 100 Q300 60 275 30" /><path d="M305 100 Q330 70 305 30"/>
+          </g>
+          <!-- reactor block -->
+          <rect x="380" y="190" width="80" height="70" fill="rgba(247,247,244,.9)" stroke="#00B6FF"/>
+          <text x="420" y="280" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#7FD7FF" letter-spacing="2">CRANE · 800 MW</text>
+          <!-- power lines -->
+          <g stroke="#F5B82E" stroke-width="1" fill="none" stroke-dasharray="3 4" opacity=".85">
+            <path d="M460 220 L520 200"/><path d="M460 240 L520 240"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:18px max(24px,3.5vw);border-top:1px solid var(--line);font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,247,244,.6)">
+    <span>Drag · Scroll · Swipe</span>
+    <span><i class="cyan" style="font-style:normal">●</i>&nbsp;Atlas&nbsp;01 / 03</span>
+  </div>
+</section>
+
+
+<!-- ===================== BREAKER 6 ===================== -->
+<section class="breaker" data-chapter="Act VII — The Capital">
+  <div class="glow" aria-hidden="true"></div>
+  <h3 class="quote reveal">A ladder to <em>one-point-one billion</em>. <br/>Conditions precedent at every rung.</h3>
+  <div class="attrib reveal d2">Act VII · The Capital</div>
+</section>
+
+<!-- ===================== ACT VII — CAPITAL LADDER ===================== -->
+<section class="capital" id="capital" data-chapter="Act VII — The Capital">
+  <div class="shell">
+    <div class="act-num reveal"><span class="line"></span>Act&nbsp;VII &nbsp;·&nbsp; <b>Capital Ladder</b></div>
+    <h2 class="h-display reveal d1" style="margin-top:24px;max-width:18ch">$10M → $100M → $256M → <em>$1.1B</em></h2>
+    <p class="lede reveal d2" style="margin-top:36px;max-width:62ch">
+      Four tiers. Each tier carries a deliverable that justifies the next. The first ten million proves the unit; the next hundred scales the line; tranches two and three scale the fleet. Conditions precedent are written into the term sheet.
+    </p>
+
+    <div class="ladder reveal" id="ladder">
+      <div class="rung" data-r="1">
+        <span class="tier">Seed · Tier I</span>
+        <span class="amt">$10<span style="font-size:.55em;color:var(--cyan);margin-left:6px">M</span></span>
+        <span class="label">Prove the unit.</span>
+        <span class="use">Container Mk.I FOAK build · validation runs · UL/CE certification · investor data room v2.</span>
+      </div>
+      <div class="rung" data-r="2">
+        <span class="tier">Series A · Tier II</span>
+        <span class="amt">$100<span style="font-size:.55em;color:var(--cyan);margin-left:6px">M</span></span>
+        <span class="label">Scale the line.</span>
+        <span class="use">One-per-week manufacturing cadence · two pilot deployments live · 200 MW / yr commercial line.</span>
+      </div>
+      <div class="rung" data-r="3">
+        <span class="tier">Tranche 2 · Contract</span>
+        <span class="amt">$256<span style="font-size:.55em;color:var(--cyan);margin-left:6px">M</span></span>
+        <span class="label">Scale the fleet.</span>
+        <span class="use">Grikitis vehicle · 12-month build-out · 100-container delivery commitment · PPA portfolio activation.</span>
+      </div>
+      <div class="rung" data-r="4">
+        <span class="tier">Tranche 3 · Contract</span>
+        <span class="amt">$1.1<span style="font-size:.55em;color:var(--gold);margin-left:6px">B</span></span>
+        <span class="label">Cross the chasm.</span>
+        <span class="use">Abid vehicle · 1 GW fleet · multi-vertical deployment · global O&amp;M network · listing pathway.</span>
+      </div>
+    </div>
+
+    <div class="pull" style="margin-top:80px">
+      <div class="reveal">
+        <div class="kicker gold">Use of Proceeds · Tier I &amp; II</div>
+        <ul style="list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:18px;font-size:13px;line-height:1.55;color:rgba(247,247,244,.78)">
+          <li><span class="cyan mono">38 %</span> · Manufacturing line</li>
+          <li><span class="cyan mono">22 %</span> · Tech integration · Destino's team</li>
+          <li><span class="cyan mono">16 %</span> · Working capital · cell &amp; magnet supply</li>
+          <li><span class="cyan mono">10 %</span> · Field deployment · pilot ops</li>
+          <li><span class="cyan mono">8 %</span>  · IP prosecution · 9 jurisdictions</li>
+          <li><span class="cyan mono">6 %</span>  · G&amp;A · insurance · advisory</li>
+        </ul>
+      </div>
+      <div class="reveal d1">
+        <div class="kicker gold">Conditions Precedent</div>
+        <ol style="padding-left:18px;margin:24px 0 0;font-size:13px;line-height:1.65;color:rgba(247,247,244,.78)">
+          <li>Container Mk.I shipped &amp; powered ≥ 1,000 cumulative MWh.</li>
+          <li>Independent verification by two of: IEP Portugal · Cambridge · ÉTS Montreal · Sandia.</li>
+          <li>Master Operating Agreement, Subscription Agreement, Side Letter executed.</li>
+          <li>IP assignment complete across all six sub-SPVs.</li>
+          <li>Pilot Program live with at least one named hyperscaler &amp; one DoD program.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BREAKER 7 ===================== -->
+<section class="breaker paper" data-chapter="Act VIII — Team">
+  <h3 class="quote reveal" style="color:var(--ink)">The work is the founders. <br/>The founders are <em>the work.</em></h3>
+  <div class="attrib reveal d2">Act VIII · Team</div>
+</section>
+
+<!-- ===================== ACT VIII — TEAM ===================== -->
+<section class="team" data-chapter="Act VIII — Team">
+  <div class="shell">
+    <div class="act-num ink reveal"><span class="line"></span>Act&nbsp;VIII &nbsp;·&nbsp; <b>Team &amp; Validators</b></div>
+    <h2 class="h-display reveal d1" style="margin-top:24px;max-width:18ch">Three founders. <em>Four hundred years</em> of validators.</h2>
+
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="avatar">CC</div>
+        <span class="role">Co-Founder</span>
+        <span class="name">Caleb Caraway</span>
+        <p class="bio">Founding partner, Dark Horse Ventures. Architect of the Unify thesis and the six-tech integration plan. Owner of the customer narrative, the dossier system, and the institutional capital relationships.</p>
+        <span class="meta">caleb@darkhorse-ventures.com</span>
+      </div>
+      <div class="team-card reveal d1">
+        <div class="avatar">AK</div>
+        <span class="role">Co-Founder · Capital</span>
+        <span class="name">Adil Kassam</span>
+        <p class="bio">Leading the capital raise. NYC roster May 2026 includes Goldman, Sartorio, Debbie, Louie. Brings the data rooms for Maglev VAWT and Electret. The closer.</p>
+        <span class="meta">+1 · 650 · 797 · 9790</span>
+      </div>
+      <div class="team-card reveal d2">
+        <div class="avatar">DD</div>
+        <span class="role">Chief Technologist</span>
+        <span class="name">Destino Daas</span>
+        <p class="bio">Integrating all six technologies into the 20-foot container. Builds the FOAK. Owns the engineering schedule, the cell-procurement strategy, and the validation protocol.</p>
+        <span class="meta">Container Mk.I · Lead Engineer</span>
+      </div>
+    </div>
+
+    <div class="validators reveal">
+      <div class="v"><span class="lbl">Validator · LENR</span><span class="nm">IEP Portugal</span><span class="det">Independent thermal calorimetry.</span></div>
+      <div class="v"><span class="lbl">Validator · LENR</span><span class="nm">University of Cambridge</span><span class="det">Cathode replication study.</span></div>
+      <div class="v"><span class="lbl">Validator · LENR</span><span class="nm">Dr. Jean-Paul Biberian</span><span class="det">Reviewer of record · CMNS.</span></div>
+      <div class="v"><span class="lbl">Validator · Regen-X</span><span class="nm">McMaster University</span><span class="det">Dr. Schofield protocol · 2,100 RPM.</span></div>
+      <div class="v"><span class="lbl">Validator · Regen-X</span><span class="nm">ÉTS Montréal</span><span class="det">Bi-toroid replicate run.</span></div>
+      <div class="v"><span class="lbl">Conference · LENR</span><span class="nm">IWAHLM-17 Bergamo</span><span class="det">March 2026 program slot.</span></div>
+      <div class="v"><span class="lbl">EnergiCell · CEO</span><span class="nm">Valeria Tyutina</span><span class="det">35 engineers · 400+ combined years.</span></div>
+      <div class="v"><span class="lbl">Chief Physicist</span><span class="nm">George Egely</span><span class="det">Hungarian Academy of Sciences.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACT IX — CTA ===================== -->
+<section class="cta" id="diligence" data-chapter="Act IX — Begin Diligence">
+  <div class="shell">
+    <div class="reveal">
+      <div class="act-num"><span class="line"></span>Act&nbsp;IX &nbsp;·&nbsp; <b>The Ask</b></div>
+    </div>
+    <h2 class="cta-marquee reveal d1" style="margin-top:36px"><em>Begin</em> diligence.</h2>
+    <p class="cta-lede reveal d2">
+      Full data room available under NDA. Pilot Program quoted in 48 hours. Container Mk.I site visits arranged on request. Adil leads capital conversations; Caleb leads the dossier; Destino leads engineering.
+    </p>
+    <a class="cta-btn reveal d3" href="mailto:caleb@darkhorse-ventures.com?subject=Unify%20Energy%20%E2%80%94%20Begin%20Diligence&body=Hi%20Caleb%2C%0A%0APlease%20share%20the%20Unify%20Energy%20full%20data%20room%20under%20NDA%2C%20and%20schedule%2030%20minutes%20to%20walk%20through%20the%20pilot%20terms.%0A%0AThanks%2C%0A" data-cursor>
+      Begin Diligence
+      <span class="arrow" aria-hidden="true">
+        <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1 5h8M5 1l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+      </span>
+    </a>
+    <div class="cta-foot">
+      <a href="mailto:caleb@darkhorse-ventures.com" data-cursor>caleb@darkhorse-ventures.com</a>
+      <a href="tel:+16507979790" data-cursor>+1 · 650 · 797 · 9790</a>
+      <span>NDA · 14-day turn</span>
+      <span>Confidential · Institutional only</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="shell">
+    <div class="row">
+      <span><b>Unify Energy LLC</b> · Delaware TopCo · 6 Sub-SPVs</span>
+      <span>Dossier · Vol. 01 · 2026</span>
+      <span><a href="#top">Return to top ↑</a></span>
+    </div>
+    <p class="disclaimer">
+      This document constitutes a confidential dossier prepared exclusively for institutional and accredited investors and may not be reproduced, redistributed, or published in any form. Forward-looking statements reflect current expectations and are subject to risks, uncertainties, and assumptions. Six-technology stack inspection rights are NDA-restricted; the forward-facing component is the Maglev VAWT generation unit. TRL assessments are honest and current as of 2026-05-20. Past validation does not guarantee future commercial performance. Numbers in this dossier — including PPA price, EaaS price, COP figures, and capital tier targets — are accurate per the locked term sheet of 2026-05-20 (Caleb-confirmed). The 90-day Pilot Program is the customer-side de-risking mechanism. © 2026 Unify Energy LLC. All rights reserved.
+    </p>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  'use strict';
+  const $ = (s,r=document)=>r.querySelector(s);
+  const $$ = (s,r=document)=>Array.from(r.querySelectorAll(s));
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let motionOn = !prefersReduced;
+
+  // ===== Motion toggle =====
+  const motionBtn = $('#motionToggle');
+  const motionState = $('#motionState');
+  function setMotion(on){
+    motionOn = on;
+    motionState.textContent = on ? 'ON' : 'OFF';
+    document.body.classList.toggle('no-motion', !on);
+  }
+  motionBtn && motionBtn.addEventListener('click', ()=>setMotion(!motionOn));
+  setMotion(motionOn);
+
+  // ===== Custom cursor =====
+  const cursor = $('#cursor');
+  if(cursor && matchMedia('(hover:hover)').matches){
+    let cx=0,cy=0,tx=0,ty=0;
+    document.addEventListener('mousemove',(e)=>{tx=e.clientX;ty=e.clientY});
+    function loop(){
+      cx += (tx-cx)*0.22; cy += (ty-cy)*0.22;
+      cursor.style.left = cx+'px'; cursor.style.top = cy+'px';
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+    $$('[data-cursor], a, button').forEach(el=>{
+      el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));
+      el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'));
+    });
+  }
+
+  // ===== Scroll progress + chapter =====
+  const progressBar = $('#progressBar');
+  const chapterLabel = $('#chapterLabel');
+  let lastChapter = '';
+  function onScroll(){
+    const h = document.documentElement.scrollHeight - innerHeight;
+    const p = h>0 ? scrollY/h : 0;
+    progressBar.style.width = (p*100).toFixed(2)+'%';
+  }
+  addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // ===== IntersectionObserver: reveals =====
+  const revealObs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in'); revealObs.unobserve(e.target); }
+    });
+  },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  $$('.reveal').forEach(el=>revealObs.observe(el));
+
+  // wrap text-only reveals in mask for typographic risers — skipped; relying on .reveal + per-section animations
+
+  // ===== Chapter tracker =====
+  const chapterObs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting && e.intersectionRatio>0.35){
+        const t = e.target.getAttribute('data-chapter') || '';
+        if(t && t!==lastChapter){
+          lastChapter = t;
+          chapterLabel.textContent = t;
+        }
+      }
+    });
+  },{threshold:[0,0.35,0.6,1]});
+  $$('[data-chapter]').forEach(el=>chapterObs.observe(el));
+
+  // ===== Number counters =====
+  const counterObs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const el = e.target;
+      const target = parseFloat(el.dataset.count);
+      const unit = el.querySelector('.u');
+      const unitHTML = unit ? unit.outerHTML : '';
+      const dur = 1400, start = performance.now();
+      function tick(now){
+        const t = Math.min(1,(now-start)/dur);
+        const eased = 1-Math.pow(1-t,3);
+        const val = target<10 ? (target*eased).toFixed(2) : Math.floor(target*eased).toLocaleString();
+        el.innerHTML = val + unitHTML;
+        if(t<1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+      counterObs.unobserve(el);
+    });
+  },{threshold:.45});
+  $$('[data-count]').forEach(el=>counterObs.observe(el));
+
+  // ===== Ladder reveal =====
+  const ladder = $('#ladder');
+  if(ladder){
+    const lo = new IntersectionObserver((es)=>{
+      es.forEach(e=>{ if(e.isIntersecting){ ladder.classList.add('in'); lo.disconnect(); } });
+    },{threshold:.35});
+    lo.observe(ladder);
+  }
+
+  // ===== Hero canvas — particle / energy field =====
+  const canvas = $('#heroCanvas');
+  if(canvas){
+    const ctx = canvas.getContext('2d');
+    let DPR = Math.min(window.devicePixelRatio||1, 2);
+    let W=0, H=0, particles=[], lines=[], mouseX=null, mouseY=null;
+    function resize(){
+      const r = canvas.getBoundingClientRect();
+      W = r.width; H = r.height;
+      canvas.width = W*DPR; canvas.height = H*DPR;
+      canvas.style.width = W+'px'; canvas.style.height = H+'px';
+      ctx.setTransform(DPR,0,0,DPR,0,0);
+      seed();
+    }
+    function seed(){
+      const count = Math.min(140, Math.floor((W*H)/14000));
+      particles = [];
+      for(let i=0;i<count;i++){
+        particles.push({
+          x: Math.random()*W,
+          y: Math.random()*H,
+          vx: (Math.random()-0.5)*0.16,
+          vy: (Math.random()-0.5)*0.12,
+          r: Math.random()*1.6+0.4,
+          a: Math.random()*0.7+0.15,
+          hue: Math.random()<0.18 ? 'gold' : 'cyan'
+        });
+      }
+    }
+    function step(){
+      ctx.clearRect(0,0,W,H);
+      // soft background gradient orb
+      const g = ctx.createRadialGradient(W*0.22, H*0.22, 40, W*0.22, H*0.22, Math.max(W,H)*0.6);
+      g.addColorStop(0,'rgba(0,182,255,.07)');
+      g.addColorStop(1,'rgba(0,182,255,0)');
+      ctx.fillStyle = g;
+      ctx.fillRect(0,0,W,H);
+
+      // wave lines (energy flow)
+      ctx.lineWidth = 1;
+      for(let l=0;l<3;l++){
+        ctx.beginPath();
+        const t = performance.now()*0.00015 + l*1.3;
+        const baseY = H*(0.38+l*0.13);
+        for(let x=0;x<=W;x+=8){
+          const y = baseY + Math.sin((x*0.006)+t)*22 + Math.cos((x*0.013)-t*1.7)*12;
+          if(x===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+        }
+        ctx.strokeStyle = l===1 ? 'rgba(0,182,255,.16)' : 'rgba(127,215,255,.07)';
+        ctx.stroke();
+      }
+
+      // particles + linking
+      for(let i=0;i<particles.length;i++){
+        const p = particles[i];
+        p.x += p.vx; p.y += p.vy;
+        if(p.x<0||p.x>W) p.vx*=-1;
+        if(p.y<0||p.y>H) p.vy*=-1;
+        // mouse repulsion
+        if(mouseX!==null){
+          const dx = p.x-mouseX, dy = p.y-mouseY, d2 = dx*dx+dy*dy;
+          if(d2<11000){
+            const f = (1-d2/11000)*0.6;
+            p.x += (dx/Math.sqrt(d2+0.1))*f;
+            p.y += (dy/Math.sqrt(d2+0.1))*f;
+          }
+        }
+        ctx.beginPath();
+        ctx.fillStyle = p.hue==='gold' ? 'rgba(245,184,46,'+p.a+')' : 'rgba(127,215,255,'+p.a+')';
+        ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+        ctx.fill();
+      }
+      // connections
+      ctx.lineWidth = 0.6;
+      for(let i=0;i<particles.length;i++){
+        for(let j=i+1;j<particles.length;j++){
+          const a = particles[i], b = particles[j];
+          const dx = a.x-b.x, dy = a.y-b.y, d2 = dx*dx+dy*dy;
+          if(d2<8500){
+            const opacity = (1 - d2/8500)*0.14;
+            ctx.strokeStyle = 'rgba(0,182,255,'+opacity+')';
+            ctx.beginPath();
+            ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+          }
+        }
+      }
+      if(motionOn) requestAnimationFrame(step);
+    }
+    canvas.addEventListener('mousemove',(e)=>{
+      const r = canvas.getBoundingClientRect();
+      mouseX = e.clientX - r.left;
+      mouseY = e.clientY - r.top;
+    });
+    canvas.addEventListener('mouseleave',()=>{mouseX=null;mouseY=null});
+    addEventListener('resize', ()=>{ resize(); }, {passive:true});
+    resize();
+    if(motionOn) requestAnimationFrame(step);
+    document.addEventListener('visibilitychange',()=>{
+      if(document.visibilityState==='visible' && motionOn) requestAnimationFrame(step);
+    });
+
+    // restart on motion toggle
+    motionBtn && motionBtn.addEventListener('click',()=>{
+      if(motionOn){
+        requestAnimationFrame(step);
+      } else {
+        // freeze
+      }
+    });
+  }
+
+  // ===== Chart line draw on intersect =====
+  const lineObs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(!e.isIntersecting) return;
+      const path = e.target.querySelector('.anim-line');
+      if(path){
+        try{
+          const len = path.getTotalLength();
+          path.style.strokeDasharray = len;
+          path.style.strokeDashoffset = len;
+          path.style.transition = 'stroke-dashoffset 1.8s cubic-bezier(.16,1,.3,1)';
+          requestAnimationFrame(()=>{ path.style.strokeDashoffset = '0'; });
+        }catch(err){}
+      }
+      lineObs.unobserve(e.target);
+    });
+  },{threshold:.4});
+  $$('.chart-card').forEach(el=>lineObs.observe(el));
+
+  // ===== Horizontal atlas: scroll snap helper =====
+  // (relies on native scroll-snap)
+
+  // ===== Anchor smooth scroll for nav =====
+  $$('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',(e)=>{
+      const id = a.getAttribute('href');
+      if(id.length<2) return;
+      const t = $(id);
+      if(t){
+        e.preventDefault();
+        t.scrollIntoView({behavior:'smooth',block:'start'});
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
